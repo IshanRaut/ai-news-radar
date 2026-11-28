@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:59:57.361346Z",
+  "generated_at": "2026-11-28T22:27:40.414195Z",
   "window_hours": 24,
   "total_items": 15,
   "items": [
@@ -38,20 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.786,
-      "importance": 0.786,
-      "importance_score": 0.786,
+      "score": 0.7321,
+      "importance": 0.7321,
+      "importance_score": 0.7321,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8698,
+        "recency": 0.6006,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-11-28T12:52:31Z",
       "latest_at": "2026-11-28T12:52:31Z",
@@ -64,79 +63,271 @@
       }
     },
     {
-      "story_id": "story_ee64f1d934b2",
-      "title": "AI Isn't That Dangerous",
-      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "primary_url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
+      "story_id": "story_bfa716bc6e4d",
+      "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控",
+      "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+      "primary_url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
-          "title": "AI Isn't That Dangerous",
-          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:42:41Z"
+          "id": "5488c7fb3ed7dafb9de3cb6a38ecdcd32b19d0ea",
+          "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控",
+          "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "7981387b33d2a2d8b70bc5df801a65dc7a016e8b",
-          "title": "AI Isn't That Dangerous",
-          "url": "https://news.ycombinator.com/item?id=50678186",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:42:41Z"
+          "id": "d81bd64b77b3981cab90cc971d7f396c926240fa",
+          "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控 / 'The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish': Anthropic says leaders pushing AI can make workers feel watched",
+          "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-28T19:05:00Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Readhub · AI",
+        "TechRadar"
       ],
       "items": [
         {
-          "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
-          "title": "AI Isn't That Dangerous",
-          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T14:42:41Z"
+          "id": "5488c7fb3ed7dafb9de3cb6a38ecdcd32b19d0ea",
+          "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控",
+          "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "7981387b33d2a2d8b70bc5df801a65dc7a016e8b",
-          "title": "AI Isn't That Dangerous",
-          "url": "https://news.ycombinator.com/item?id=50678186",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T14:42:41Z"
+          "id": "d81bd64b77b3981cab90cc971d7f396c926240fa",
+          "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控 / 'The underlying approach was to shift people’s jobs toward the tasks that AI can’t yet accomplish': Anthropic says leaders pushing AI can make workers feel watched",
+          "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+          "source": "TechRadar",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-11-28T19:05:00Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5373,
-      "importance": 0.5373,
-      "importance_score": 0.5373,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9463,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-28T14:42:41Z",
-      "latest_at": "2026-11-28T14:42:41Z",
+      "earliest_at": "2026-11-28T19:05:00Z",
+      "latest_at": "2026-11-28T22:27:40.414195Z",
       "primary_item": {
-        "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
-        "title": "AI Isn't That Dangerous",
-        "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+        "id": "5488c7fb3ed7dafb9de3cb6a38ecdcd32b19d0ea",
+        "title": "Anthropic 报告：推动 AI 落地的领导者可能让员工感到被监控",
+        "url": "https://www.techradar.com/pro/the-underlying-approach-was-to-shift-peoples-jobs-toward-the-tasks-that-ai-cant-yet-accomplish-anthropic-says-leaders-pushing-ai-can-make-workers-feel-watched",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_51e0eb9f7901",
+      "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "primary_url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "66f5cb7bdf232809798322cc35e7492408817d6a",
+          "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "9dead436605af41f8a70c646b11eb373d02a92bc",
+          "title": "暂停 / Moratorium",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T17:53:02Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "66f5cb7bdf232809798322cc35e7492408817d6a",
+          "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "9dead436605af41f8a70c646b11eb373d02a92bc",
+          "title": "暂停 / Moratorium",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T17:53:02Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T17:53:02Z",
+      "latest_at": "2026-11-28T22:27:40.414195Z",
+      "primary_item": {
+        "id": "66f5cb7bdf232809798322cc35e7492408817d6a",
+        "title": "由于人工智能生成的报告大量涌入，Donald Knuth 暂停了错误赏金 / Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+        "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_00b58e4385b8",
+      "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "primary_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
+          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
+          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
+          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
+          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T10:37:40Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
+          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
+          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
+          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T10:37:40Z"
+        },
+        {
+          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
+          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://news.ycombinator.com/item?id=50676390",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T10:37:40Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.4994,
+      "importance": 0.4994,
+      "importance_score": 0.4994,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.5069,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T10:37:40Z",
+      "latest_at": "2026-11-28T10:37:40Z",
+      "primary_item": {
+        "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
+        "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
@@ -195,14 +386,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5191,
-      "importance": 0.5191,
-      "importance_score": 0.5191,
+      "score": 0.4653,
+      "importance": 0.4653,
+      "importance_score": 0.4653,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8556,
+        "recency": 0.5863,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -273,14 +464,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5169,
-      "importance": 0.5169,
-      "importance_score": 0.5169,
+      "score": 0.463,
+      "importance": 0.463,
+      "importance_score": 0.463,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8444,
+        "recency": 0.5752,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -298,30 +489,30 @@
       }
     },
     {
-      "story_id": "story_be5385e90aa3",
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "url": "https://github.com/RiccardoSottini/AffrescoUI",
-      "primary_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "story_id": "story_ee64f1d934b2",
+      "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+      "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+      "primary_url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
+          "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
+          "published_at": "2026-11-28T14:42:41Z"
         },
         {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://news.ycombinator.com/item?id=50677861",
+          "id": "7981387b33d2a2d8b70bc5df801a65dc7a016e8b",
+          "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+          "url": "https://news.ycombinator.com/item?id=50678186",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
+          "published_at": "2026-11-28T14:42:41Z"
         }
       ],
       "source_count": 2,
@@ -331,46 +522,46 @@
       ],
       "items": [
         {
-          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
+          "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-28T14:09:39Z"
+          "published_at": "2026-11-28T14:42:41Z"
         },
         {
-          "id": "63ff4087173727bcff49782810012661b066e4d7",
-          "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-          "url": "https://news.ycombinator.com/item?id=50677861",
+          "id": "7981387b33d2a2d8b70bc5df801a65dc7a016e8b",
+          "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+          "url": "https://news.ycombinator.com/item?id=50678186",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-11-28T14:09:39Z"
+          "published_at": "2026-11-28T14:42:41Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
+      "score": 0.4834,
+      "importance": 0.4834,
+      "importance_score": 0.4834,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9234,
+        "recency": 0.6771,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-28T14:09:39Z",
-      "latest_at": "2026-11-28T14:09:39Z",
+      "earliest_at": "2026-11-28T14:42:41Z",
+      "latest_at": "2026-11-28T14:42:41Z",
       "primary_item": {
-        "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
-        "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "id": "fe4268ad17cd32fc718d7a7320fed18f76ec5dd1",
+        "title": "人工智能并没有那么危险 / AI Isn't That Dangerous",
+        "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
@@ -429,14 +620,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.488,
-      "importance": 0.488,
-      "importance_score": 0.488,
+      "score": 0.4341,
+      "importance": 0.4341,
+      "importance_score": 0.4341,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6998,
+        "recency": 0.4305,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -526,14 +717,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4774,
-      "importance": 0.4774,
-      "importance_score": 0.4774,
+      "score": 0.4236,
+      "importance": 0.4236,
+      "importance_score": 0.4236,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5221,
+        "recency": 0.2529,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -551,8 +742,86 @@
       }
     },
     {
+      "story_id": "story_be5385e90aa3",
+      "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+      "url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "primary_url": "https://github.com/RiccardoSottini/AffrescoUI",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T14:09:39Z"
+        },
+        {
+          "id": "63ff4087173727bcff49782810012661b066e4d7",
+          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://news.ycombinator.com/item?id=50677861",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T14:09:39Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T14:09:39Z"
+        },
+        {
+          "id": "63ff4087173727bcff49782810012661b066e4d7",
+          "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+          "url": "https://news.ycombinator.com/item?id=50677861",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-11-28T14:09:39Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4788,
+      "importance": 0.4788,
+      "importance_score": 0.4788,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6542,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-11-28T14:09:39Z",
+      "latest_at": "2026-11-28T14:09:39Z",
+      "primary_item": {
+        "id": "1d715a31727dab7ecbf498ea8943fec157bf094a",
+        "title": "为什么停在 Emacs 上？您或 AI 在运行时在 Clojure 中重新编程的本机应用程序 / Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+        "url": "https://github.com/RiccardoSottini/AffrescoUI",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
       "story_id": "story_bddeec819ad4",
-      "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
       "url": "https://koppar.ai/blog/lte-modem-bring-up",
       "primary_url": "https://koppar.ai/blog/lte-modem-bring-up",
       "source": "Hacker News · 24h最热",
@@ -560,7 +829,7 @@
       "sources": [
         {
           "id": "c482ed0cf855d2a3365cc375ed576959514c0604",
-          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
           "url": "https://koppar.ai/blog/lte-modem-bring-up",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -569,7 +838,7 @@
         },
         {
           "id": "bf373e7523000a4ea8574f15442c792ad2468134",
-          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
           "url": "https://news.ycombinator.com/item?id=50677822",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -585,7 +854,7 @@
       "items": [
         {
           "id": "c482ed0cf855d2a3365cc375ed576959514c0604",
-          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
           "url": "https://koppar.ai/blog/lte-modem-bring-up",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -594,7 +863,7 @@
         },
         {
           "id": "bf373e7523000a4ea8574f15442c792ad2468134",
-          "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+          "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
           "url": "https://news.ycombinator.com/item?id=50677822",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -604,14 +873,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5322,
-      "importance": 0.5322,
-      "importance_score": 0.5322,
+      "score": 0.4784,
+      "importance": 0.4784,
+      "importance_score": 0.4784,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9211,
+        "recency": 0.6518,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -622,7 +891,7 @@
       "latest_at": "2026-11-28T14:06:19Z",
       "primary_item": {
         "id": "c482ed0cf855d2a3365cc375ed576959514c0604",
-        "title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+        "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
         "url": "https://koppar.ai/blog/lte-modem-bring-up",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
@@ -630,7 +899,7 @@
     },
     {
       "story_id": "story_a47ff2eccf68",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+      "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
       "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
       "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
       "source": "Hacker News · 24h最热",
@@ -638,7 +907,7 @@
       "sources": [
         {
           "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
           "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -647,7 +916,7 @@
         },
         {
           "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
           "url": "https://news.ycombinator.com/item?id=50676752",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -663,7 +932,7 @@
       "items": [
         {
           "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
           "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -672,7 +941,7 @@
         },
         {
           "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
           "url": "https://news.ycombinator.com/item?id=50676752",
           "source": "hackernews",
           "source_name": "NewsNow",
@@ -682,14 +951,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5143,
-      "importance": 0.5143,
-      "importance_score": 0.5143,
+      "score": 0.4604,
+      "importance": 0.4604,
+      "importance_score": 0.4604,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8313,
+        "recency": 0.5621,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -700,268 +969,15 @@
       "latest_at": "2026-11-28T11:57:04Z",
       "primary_item": {
         "id": "f95907298469721541f72b14a848f684b1649395",
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
         "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
     },
     {
-      "story_id": "story_061346cb2f74",
-      "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s",
-      "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-      "primary_url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-      "source": "runtimenotes.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3f7be7e51bb3571eb9896ab731c28beb007d26c6",
-          "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s",
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "runtimenotes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T19:11:54.278000Z"
-        },
-        {
-          "id": "b5db33a8a39e77087df4a724711c0a7e16b165ec",
-          "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T18:59:55Z"
-        },
-        {
-          "id": "5ff304159646cb622000589a53a5abbcbd32d4e9",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "url": "https://news.ycombinator.com/item?id=50670443",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T18:59:55Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "runtimenotes.com"
-      ],
-      "items": [
-        {
-          "id": "3f7be7e51bb3571eb9896ab731c28beb007d26c6",
-          "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s",
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "runtimenotes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T19:11:54.278000Z"
-        },
-        {
-          "id": "b5db33a8a39e77087df4a724711c0a7e16b165ec",
-          "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T18:59:55Z"
-        },
-        {
-          "id": "5ff304159646cb622000589a53a5abbcbd32d4e9",
-          "title": "显示 HN：在 1 GB10 上从 vLLM 中的 Inkling 2 Mini 获得 101 tok/s / Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-          "url": "https://news.ycombinator.com/item?id=50670443",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T18:59:55Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.3997,
-      "importance": 0.3997,
-      "importance_score": 0.3997,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1333,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T18:59:55Z",
-      "latest_at": "2026-11-27T19:11:54.278000Z",
-      "primary_item": {
-        "id": "3f7be7e51bb3571eb9896ab731c28beb007d26c6",
-        "title": "Show HN: 在一台 GB10 上，通过 vLLM 使 Inkling 2 Mini 达到 101 tok/s",
-        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10",
-        "source": "runtimenotes.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_00b58e4385b8",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "primary_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5032,
-      "importance": 0.5032,
-      "importance_score": 0.5032,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7762,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T10:37:40Z",
-      "latest_at": "2026-11-28T10:37:40Z",
-      "primary_item": {
-        "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-        "title": "Claude Code sabotage: preliminary benchmarking",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_f21d90605390",
-      "title": "我害怕人工智能",
-      "url": "https://thesoapbox.email/archive/3",
-      "primary_url": "https://thesoapbox.email/archive/3",
-      "source": "thesoapbox.email",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-          "title": "我害怕人工智能",
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "thesoapbox.email",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T18:39:34.459000Z"
-        },
-        {
-          "id": "e5ba0781667491f36d846b9e8267c8269aaae1a1",
-          "title": "我害怕人工智能 / I'm Scared of AI",
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T17:45:31Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "thesoapbox.email"
-      ],
-      "items": [
-        {
-          "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-          "title": "我害怕人工智能",
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "thesoapbox.email",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-27T18:39:34.459000Z"
-        },
-        {
-          "id": "e5ba0781667491f36d846b9e8267c8269aaae1a1",
-          "title": "我害怕人工智能 / I'm Scared of AI",
-          "url": "https://thesoapbox.email/archive/3",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-27T17:45:31Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3702,
-      "importance": 0.3702,
-      "importance_score": 0.3702,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1108,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-27T17:45:31Z",
-      "latest_at": "2026-11-27T18:39:34.459000Z",
-      "primary_item": {
-        "id": "9dcca2d45dd1cfac8460fe746cf240000fb02e22",
-        "title": "我害怕人工智能",
-        "url": "https://thesoapbox.email/archive/3",
-        "source": "thesoapbox.email",
-        "source_name": "Buzzing"
-      }
-    },
-    {
       "story_id": "story_50f0be167f44",
-      "title": "GTA 6: The AI race to clone the biggest video game for PC",
+      "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
       "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
       "primary_url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
       "source": "Hacker News · 24h最热",
@@ -969,7 +985,7 @@
       "sources": [
         {
           "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-          "title": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
           "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -994,7 +1010,7 @@
       "items": [
         {
           "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-          "title": "GTA 6: The AI race to clone the biggest video game for PC",
+          "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
           "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -1013,14 +1029,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.498,
-      "importance": 0.498,
-      "importance_score": 0.498,
+      "score": 0.4441,
+      "importance": 0.4441,
+      "importance_score": 0.4441,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.75,
+        "recency": 0.4807,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1031,7 +1047,7 @@
       "latest_at": "2026-11-28T09:59:57Z",
       "primary_item": {
         "id": "2daf3e8b572370365e3345dacc021d01623ebee1",
-        "title": "GTA 6: The AI race to clone the biggest video game for PC",
+        "title": "GTA 6：人工智能竞赛克隆最大的 PC 视频游戏 / GTA 6: The AI race to clone the biggest video game for PC",
         "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
@@ -1091,14 +1107,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4707,
-      "importance": 0.4707,
-      "importance_score": 0.4707,
+      "score": 0.4168,
+      "importance": 0.4168,
+      "importance_score": 0.4168,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6134,
+        "recency": 0.3442,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1116,79 +1132,78 @@
       }
     },
     {
-      "story_id": "story_42792ea1ec91",
-      "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-      "url": "https://github.com/skeeto/prospero",
-      "primary_url": "https://github.com/skeeto/prospero",
+      "story_id": "story_c3a8b50ae7df",
+      "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "primary_url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://github.com/skeeto/prospero",
+          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
+          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-27T20:23:14Z"
+          "published_at": "2026-11-28T03:49:21Z"
         },
         {
-          "id": "2c1bf4c5a071731b7606bd30365c395c7a0913f8",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://news.ycombinator.com/item?id=50671275",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T20:23:14Z"
+          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
+          "title": "克努斯：暂停受理错误报告 / Moratorium",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T03:49:21Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://github.com/skeeto/prospero",
+          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
+          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-11-27T20:23:14Z"
+          "published_at": "2026-11-28T03:49:21Z"
         },
         {
-          "id": "2c1bf4c5a071731b7606bd30365c395c7a0913f8",
-          "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://news.ycombinator.com/item?id=50671275",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-27T20:23:14Z"
+          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
+          "title": "克努斯：暂停受理错误报告 / Moratorium",
+          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-11-28T03:49:21Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.3846,
-      "importance": 0.3846,
-      "importance_score": 0.3846,
+      "score": 0.3927,
+      "importance": 0.3927,
+      "importance_score": 0.3927,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.1828,
+        "recency": 0.2234,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-11-27T20:23:14Z",
-      "latest_at": "2026-11-27T20:23:14Z",
+      "earliest_at": "2026-11-28T03:49:21Z",
+      "latest_at": "2026-11-28T03:49:21Z",
       "primary_item": {
-        "id": "63ec982a6a936d92cf04993b50aec68ad7036d56",
-        "title": "Prospero：使用 ImGui 的无膨胀原生 AI 编码工具 / Prospero: Bloat-free, native AI coding harness with ImGui",
-        "url": "https://github.com/skeeto/prospero",
+        "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
+        "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
+        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
