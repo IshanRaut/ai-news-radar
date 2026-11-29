@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T03:11:15.943195Z",
+  "generated_at": "2026-11-29T12:23:29.011809Z",
   "window_hours": 24,
-  "total_items": 12,
+  "total_items": 5,
   "items": [
     {
       "story_id": "story_bfa716bc6e4d",
@@ -57,14 +57,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5086,
-      "importance": 0.5086,
-      "importance_score": 0.5086,
+      "score": 0.4319,
+      "importance": 0.4319,
+      "importance_score": 0.4319,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8031,
+        "recency": 0.4196,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -135,14 +135,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5086,
-      "importance": 0.5086,
-      "importance_score": 0.5086,
+      "score": 0.4319,
+      "importance": 0.4319,
+      "importance_score": 0.4319,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8031,
+        "recency": 0.4196,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -157,276 +157,6 @@
         "url": "https://cs.stanford.edu/~knuth/moratorium.html",
         "source": "Readhub · AI",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_00b58e4385b8",
-      "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "primary_url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "a952eb8d2a216a209065a534f55d6f8882b98302",
-          "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "2d9e263865b3b758a10fa24efe70532b7d51421e",
-          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T10:37:40Z"
-        },
-        {
-          "id": "03bac59956ab187e28d42413fabd0858d479a1c6",
-          "title": "任务框架会改变克劳德代码的工作方式吗？初步研究 / Does Task Framing Change How Claude Code Works? A Preliminary Study",
-          "url": "https://news.ycombinator.com/item?id=50676390",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T10:37:40Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.46,
-      "importance": 0.46,
-      "importance_score": 0.46,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.31,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T10:37:40Z",
-      "latest_at": "2026-11-28T10:37:40Z",
-      "primary_item": {
-        "id": "9a6687daf55359af4f05457e5b067a384cef7ba3",
-        "title": "克劳德代码破坏：初步基准测试 / Claude Code sabotage: preliminary benchmarking",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_53997f7a93f0",
-      "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-      "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-      "primary_url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:31:58.402000Z"
-        },
-        {
-          "id": "71395a65114b53d25da3e7a1acf246e428a4b882",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？ / So, are we all just supposed to walk around talking to AI now?",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T12:04:01Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:31:58.402000Z"
-        },
-        {
-          "id": "71395a65114b53d25da3e7a1acf246e428a4b882",
-          "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？ / So, are we all just supposed to walk around talking to AI now?",
-          "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T12:04:01Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4259,
-      "importance": 0.4259,
-      "importance_score": 0.4259,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3894,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T12:04:01Z",
-      "latest_at": "2026-11-28T12:31:58.402000Z",
-      "primary_item": {
-        "id": "002700c67c0d0987461f9b2d450b3ac6a60d180a",
-        "title": "难道只有我觉得在公共场合跟AI说话很奇怪吗？",
-        "url": "https://www.businessinsider.com/talking-to-ai-voice-public-feels-weird-2026-11",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c0ec0bccd2ac",
-      "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "source": "www.bbc.co.uk",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:15:54.093000Z"
-        },
-        {
-          "id": "fa72133364fe36b2aa3504eb68be2043ecc75d36",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉 / OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T11:35:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "BBC News",
-        "www.bbc.co.uk"
-      ],
-      "items": [
-        {
-          "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "www.bbc.co.uk",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T12:15:54.093000Z"
-        },
-        {
-          "id": "fa72133364fe36b2aa3504eb68be2043ecc75d36",
-          "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉 / OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-11-28T11:35:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4236,
-      "importance": 0.4236,
-      "importance_score": 0.4236,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3782,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T11:35:34Z",
-      "latest_at": "2026-11-28T12:15:54.093000Z",
-      "primary_item": {
-        "id": "6932f9fa3f90df3b608d27482101d8b3fcb8d172",
-        "title": "OpenAI 就苹果涉嫌窃取商业秘密一事提起反诉",
-        "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-        "source": "www.bbc.co.uk",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -483,14 +213,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.444,
-      "importance": 0.444,
-      "importance_score": 0.444,
+      "score": 0.3673,
+      "importance": 0.3673,
+      "importance_score": 0.3673,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4802,
+        "recency": 0.0967,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -505,84 +235,6 @@
         "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_e006ed8d40ae",
-      "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-      "url": "https://fleetlayer.ai",
-      "primary_url": "https://fleetlayer.ai",
-      "source": "fleetlayer.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-          "url": "https://fleetlayer.ai",
-          "source": "fleetlayer.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T08:47:37.532000Z"
-        },
-        {
-          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://fleetlayer.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T08:37:09Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "fleetlayer.ai"
-      ],
-      "items": [
-        {
-          "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-          "url": "https://fleetlayer.ai",
-          "source": "fleetlayer.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T08:47:37.532000Z"
-        },
-        {
-          "id": "503a11e6ea2dc99e04c2c6b2ef4fd25533b8d099",
-          "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架 / Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
-          "url": "https://fleetlayer.ai",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T08:37:09Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3947,
-      "importance": 0.3947,
-      "importance_score": 0.3947,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2336,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T08:37:09Z",
-      "latest_at": "2026-11-28T08:47:37.532000Z",
-      "primary_item": {
-        "id": "c1b40f5b4448866773ae8b5838e20078ad1c4ca3",
-        "title": "Show HN: Fleetlayer——用于在多台机器上运行多个AI代理的框架",
-        "url": "https://fleetlayer.ai",
-        "source": "fleetlayer.ai",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -639,14 +291,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4394,
-      "importance": 0.4394,
-      "importance_score": 0.4394,
+      "score": 0.3627,
+      "importance": 0.3627,
+      "importance_score": 0.3627,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4572,
+        "recency": 0.0737,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -717,14 +369,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.439,
-      "importance": 0.439,
-      "importance_score": 0.439,
+      "score": 0.3623,
+      "importance": 0.3623,
+      "importance_score": 0.3623,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4549,
+        "recency": 0.0714,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -737,239 +389,6 @@
         "id": "c482ed0cf855d2a3365cc375ed576959514c0604",
         "title": "AI 设计的 USB-C LTE 调制解调器已建成，可以拨打电话 / The AI-designed USB-C LTE Modem is built, and it makes calls",
         "url": "https://koppar.ai/blog/lte-modem-bring-up",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_a47ff2eccf68",
-      "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "primary_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
-        },
-        {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://news.ycombinator.com/item?id=50676752",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "f95907298469721541f72b14a848f684b1649395",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T11:57:04Z"
-        },
-        {
-          "id": "7f1d8ec8fabba4848138f1a532ab3062b56ddafe",
-          "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://news.ycombinator.com/item?id=50676752",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-28T11:57:04Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.421,
-      "importance": 0.421,
-      "importance_score": 0.421,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3651,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T11:57:04Z",
-      "latest_at": "2026-11-28T11:57:04Z",
-      "primary_item": {
-        "id": "f95907298469721541f72b14a848f684b1649395",
-        "title": "拥抱面部隐藏恶意软件的 GGUF LLM 模型已造成 2400 名受害者 / GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_1b1ad1135220",
-      "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕 / AI labs sitting on 'bombshell' revelations, experts warn",
-      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "primary_url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "26960ff76125c6f8c9e2447e8bb933f776c2c6fe",
-          "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕 / AI labs sitting on 'bombshell' revelations, experts warn",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T06:43:19Z"
-        },
-        {
-          "id": "ad2aa6e9236ec30fbde0d770bca5514297921472",
-          "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T05:19:30.770000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.theguardian.com"
-      ],
-      "items": [
-        {
-          "id": "26960ff76125c6f8c9e2447e8bb933f776c2c6fe",
-          "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕 / AI labs sitting on 'bombshell' revelations, experts warn",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T06:43:19Z"
-        },
-        {
-          "id": "ad2aa6e9236ec30fbde0d770bca5514297921472",
-          "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕",
-          "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-          "source": "www.theguardian.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-11-28T05:19:30.770000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3775,
-      "importance": 0.3775,
-      "importance_score": 0.3775,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.1473,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T05:19:30.770000Z",
-      "latest_at": "2026-11-28T06:43:19Z",
-      "primary_item": {
-        "id": "26960ff76125c6f8c9e2447e8bb933f776c2c6fe",
-        "title": "专家警告称，人工智能实验室掌握着可能引发全球混乱的“爆炸性”内幕 / AI labs sitting on 'bombshell' revelations, experts warn",
-        "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_c3a8b50ae7df",
-      "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "primary_url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        },
-        {
-          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
-          "title": "克努斯：暂停受理错误报告 / Moratorium",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-          "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        },
-        {
-          "id": "dd1f37d8c36aa0b04a12353c481e10c8670c2bc7",
-          "title": "克努斯：暂停受理错误报告 / Moratorium",
-          "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-11-28T03:49:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3533,
-      "importance": 0.3533,
-      "importance_score": 0.3533,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.0264,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-28T03:49:21Z",
-      "latest_at": "2026-11-28T03:49:21Z",
-      "primary_item": {
-        "id": "7cc65c0c380d83beaf4bb9acc340f6a7365a113a",
-        "title": "克努斯：暂停受理错误报告 / Knuth: Moratorium on Error Reports",
-        "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
