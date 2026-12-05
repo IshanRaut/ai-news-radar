@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:59:16.136925Z",
+  "generated_at": "2026-12-05T10:30:44.105738Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,14 +38,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8451,
-      "importance": 0.8451,
-      "importance_score": 0.8451,
+      "score": 0.7741,
+      "importance": 0.7741,
+      "importance_score": 0.7741,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.8607,
+        "recency": 0.5055,
         "story_heat": 0.0
       },
       "category": "official",
@@ -99,14 +99,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.838,
-      "importance": 0.838,
-      "importance_score": 0.838,
+      "score": 0.767,
+      "importance": 0.767,
+      "importance_score": 0.767,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8852,
+        "recency": 0.53,
         "story_heat": 0.0
       },
       "category": "official",
@@ -123,6 +123,143 @@
         "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_de7ba3e56829",
+      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+      "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+      "primary_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-05T01:29:08Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
+          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-05T01:29:08Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7368,
+      "importance": 0.7368,
+      "importance_score": 0.7368,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6239,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-05T01:29:08Z",
+      "latest_at": "2026-12-05T01:29:08Z",
+      "primary_item": {
+        "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
+        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_b459f955fab7",
+      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+      "primary_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+      "source": "SemiAnalysis",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "fa13da521a911b857aca058c182be874ee64f380",
+          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "source": "SemiAnalysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T22:19:30Z"
+        },
+        {
+          "id": "588debec245e35541e35ba2294d1d9bfb310395d",
+          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "source": "SemiAnalysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T22:19:30Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "SemiAnalysis"
+      ],
+      "items": [
+        {
+          "id": "fa13da521a911b857aca058c182be874ee64f380",
+          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "source": "SemiAnalysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T22:19:30Z"
+        },
+        {
+          "id": "588debec245e35541e35ba2294d1d9bfb310395d",
+          "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+          "source": "SemiAnalysis",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-04T22:19:30Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7354,
+      "importance": 0.7354,
+      "importance_score": 0.7354,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.4922,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-04T22:19:30Z",
+      "latest_at": "2026-12-04T22:19:30Z",
+      "primary_item": {
+        "id": "fa13da521a911b857aca058c182be874ee64f380",
+        "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+        "source": "SemiAnalysis",
+        "source_name": "AI HOT"
       }
     },
     {
@@ -160,20 +297,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7954,
-      "importance": 0.7954,
-      "importance_score": 0.7954,
+      "score": 0.7244,
+      "importance": 0.7244,
+      "importance_score": 0.7244,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9172,
+        "recency": 0.562,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-05T00:00:00Z",
       "latest_at": "2026-12-05T00:00:00Z",
@@ -182,246 +318,6 @@
         "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
         "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
         "source": "Replit：Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_2cb585ffaad3",
-      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-      "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "primary_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T23:11:04Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T23:11:04Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7886,
-      "importance": 0.7886,
-      "importance_score": 0.7886,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8832,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T23:11:04Z",
-      "latest_at": "2026-12-04T23:11:04Z",
-      "primary_item": {
-        "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-        "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_aa1a4628033e",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "primary_url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T22:50:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ado Kukic"
-      ],
-      "items": [
-        {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T22:50:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7857,
-      "importance": 0.7857,
-      "importance_score": 0.7857,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8687,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:50:08Z",
-      "latest_at": "2026-12-04T22:50:08Z",
-      "primary_item": {
-        "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_b459f955fab7",
-      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "primary_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "source": "SemiAnalysis",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "fa13da521a911b857aca058c182be874ee64f380",
-          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T22:19:30Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "SemiAnalysis"
-      ],
-      "items": [
-        {
-          "id": "fa13da521a911b857aca058c182be874ee64f380",
-          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T22:19:30Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7815,
-      "importance": 0.7815,
-      "importance_score": 0.7815,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8474,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:19:30Z",
-      "latest_at": "2026-12-04T22:19:30Z",
-      "primary_item": {
-        "id": "fa13da521a911b857aca058c182be874ee64f380",
-        "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-        "source": "SemiAnalysis",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_5ba80abc57f1",
-      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-      "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "primary_url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "source": "Amazon Science",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T21:43:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Amazon Science"
-      ],
-      "items": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T21:43:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7764,
-      "importance": 0.7764,
-      "importance_score": 0.7764,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8221,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T21:43:06Z",
-      "latest_at": "2026-12-04T21:43:06Z",
-      "primary_item": {
-        "id": "2d43373113975c512d8e76601723bec0833b3cad",
-        "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-        "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-        "source": "Amazon Science",
         "source_name": "AI HOT"
       }
     },
@@ -460,14 +356,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8361,
-      "importance": 0.8361,
-      "importance_score": 0.8361,
+      "score": 0.7651,
+      "importance": 0.7651,
+      "importance_score": 0.7651,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.8754,
+        "recency": 0.5203,
         "story_heat": 0.0
       },
       "category": "official",
@@ -484,125 +380,6 @@
         "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_ad291785346f",
-      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-      "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "primary_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "source": "Artificial Analysis",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "07295a16c8f180819268a3cb798de19ecee962db",
-          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T20:27:32Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Artificial Analysis"
-      ],
-      "items": [
-        {
-          "id": "07295a16c8f180819268a3cb798de19ecee962db",
-          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T20:27:32Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7659,
-      "importance": 0.7659,
-      "importance_score": 0.7659,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7696,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T20:27:32Z",
-      "latest_at": "2026-12-04T20:27:32Z",
-      "primary_item": {
-        "id": "07295a16c8f180819268a3cb798de19ecee962db",
-        "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-        "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-        "source": "Artificial Analysis",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_3bb4e4a2c363",
-      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "primary_url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "source": "Satya Nadella",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-          "source": "Satya Nadella",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T18:04:24Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Satya Nadella"
-      ],
-      "items": [
-        {
-          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-          "source": "Satya Nadella",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T18:04:24Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.746,
-      "importance": 0.746,
-      "importance_score": 0.746,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6702,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T18:04:24Z",
-      "latest_at": "2026-12-04T18:04:24Z",
-      "primary_item": {
-        "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-        "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-        "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-        "source": "Satya Nadella",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -640,14 +417,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8306,
-      "importance": 0.8306,
-      "importance_score": 0.8306,
+      "score": 0.7595,
+      "importance": 0.7595,
+      "importance_score": 0.7595,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.7879,
+        "recency": 0.4327,
         "story_heat": 0.0
       },
       "category": "official",
@@ -664,282 +441,6 @@
         "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_4eab2070e4a3",
-      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-      "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "primary_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "source": "Comfy Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-          "source": "Comfy Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:35:14Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Comfy Blog"
-      ],
-      "items": [
-        {
-          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-          "source": "Comfy Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:35:14Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7337,
-      "importance": 0.7337,
-      "importance_score": 0.7337,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6083,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T16:35:14Z",
-      "latest_at": "2026-12-04T16:35:14Z",
-      "primary_item": {
-        "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-        "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-        "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-        "source": "Comfy Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_c599d4d7ab87",
-      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-      "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "primary_url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "source": "OpenAI 官网动态",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-          "source": "OpenAI 官网动态",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI 官网动态"
-      ],
-      "items": [
-        {
-          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-          "source": "OpenAI 官网动态",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7288,
-      "importance": 0.7288,
-      "importance_score": 0.7288,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5838,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
-      "primary_item": {
-        "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-        "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-        "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-        "source": "OpenAI 官网动态",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_c7c8ad6e4c84",
-      "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-      "url": "https://www.aibase.com/news/32707",
-      "primary_url": "https://www.aibase.com/news/32707",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-          "url": "https://www.aibase.com/news/32707",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:43:38.662675Z"
-        },
-        {
-          "id": "02e5b86e40293af743ea86c9c425750ed6aff402",
-          "title": "Anthropic股票将于12月21日纳入纳斯达克100指数",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T14:05:34.388000Z"
-        },
-        {
-          "id": "950f6a97e2897436f6afedbfb23c4ad7963973f4",
-          "title": "Anthropic将于12月加入纳斯达克100指数",
-          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T08:13:42.755000Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "AIbase",
-        "finance.yahoo.com",
-        "www.ft.com"
-      ],
-      "items": [
-        {
-          "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-          "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-          "url": "https://www.aibase.com/news/32707",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T09:43:38.662675Z"
-        },
-        {
-          "id": "02e5b86e40293af743ea86c9c425750ed6aff402",
-          "title": "Anthropic股票将于12月21日纳入纳斯达克100指数",
-          "url": "https://finance.yahoo.com/markets/article/anthropic-stock-to-join-nasdaq-100-on-dec-21-135413339.html",
-          "source": "finance.yahoo.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T14:05:34.388000Z"
-        },
-        {
-          "id": "950f6a97e2897436f6afedbfb23c4ad7963973f4",
-          "title": "Anthropic将于12月加入纳斯达克100指数",
-          "url": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
-          "source": "www.ft.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-04T08:13:42.755000Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.7265,
-      "importance": 0.7265,
-      "importance_score": 0.7265,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3225,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source",
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T08:13:42.755000Z",
-      "latest_at": "2026-12-04T14:05:34.388000Z",
-      "primary_item": {
-        "id": "a3d1f2c23f745d59190f57c8c92404bf7ccf5949",
-        "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-        "url": "https://www.aibase.com/news/32707",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_8a3d6a2d3dd9",
-      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "primary_url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T19:04:15Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Ado Kukic"
-      ],
-      "items": [
-        {
-          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T19:04:15Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7544,
-      "importance": 0.7544,
-      "importance_score": 0.7544,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7118,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T19:04:15Z",
-      "latest_at": "2026-12-04T19:04:15Z",
-      "primary_item": {
-        "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-        "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-        "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
       }
     },
     {
@@ -977,21 +478,20 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7954,
-      "importance": 0.7954,
-      "importance_score": 0.7954,
+      "score": 0.7243,
+      "importance": 0.7243,
+      "importance_score": 0.7243,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.6719,
+        "recency": 0.3167,
         "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-04T18:06:45Z",
       "latest_at": "2026-12-04T18:06:45Z",
@@ -1004,319 +504,1011 @@
       }
     },
     {
-      "story_id": "story_20ba97b57e83",
-      "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-      "url": "https://www.aibase.com/news/32712",
-      "primary_url": "https://www.aibase.com/news/32712",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_8da69b1bc103",
+      "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
+      "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "primary_url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
+          "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T07:25:37.035000Z"
         },
         {
-          "id": "68237361bae13989ed1979bfcb117ed447f8b60a",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/zh/news/32712",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "eda64eda2f171630f890a83675caf7d360f0362a",
+          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定”",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T21:33:44.319000Z"
+        },
+        {
+          "id": "81e29fa450f6e8b8e13550f11efd411e2770738e",
+          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定” / Scale AI is laying off dozens of employees on its frontier data team",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T21:18:10Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Business Insider",
+        "www.businessinsider.com"
       ],
       "items": [
         {
-          "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/news/32712",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
+          "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T07:25:37.035000Z"
         },
         {
-          "id": "68237361bae13989ed1979bfcb117ed447f8b60a",
-          "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-          "url": "https://www.aibase.com/zh/news/32712",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "eda64eda2f171630f890a83675caf7d360f0362a",
+          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定”",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T21:33:44.319000Z"
+        },
+        {
+          "id": "81e29fa450f6e8b8e13550f11efd411e2770738e",
+          "title": "Scale AI表示，在裁减一个核心团队时，它做出了一个“艰难的决定” / Scale AI is laying off dozens of employees on its frontier data team",
+          "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-04T21:18:10Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.7048,
-      "importance": 0.7048,
-      "importance_score": 0.7048,
-      "importance_label": "值得关注",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5473,
+      "importance": 0.5473,
+      "importance_score": 0.5473,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3391,
-        "story_heat": 0.25
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8714,
+        "story_heat": 0.5
       },
-      "category": "watch",
+      "category": "multi_source",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:07:38.662675Z",
-      "latest_at": "2026-12-04T10:07:38.662675Z",
+      "earliest_at": "2026-12-04T21:18:10Z",
+      "latest_at": "2026-12-05T07:25:37.035000Z",
       "primary_item": {
-        "id": "d37d56ce7ee93f3aa9243fb5626725146ec8c4e9",
-        "title": "Arena 发布首份 AI 智能体安全榜，15 款开源模型危险请求平均服从率约 15%",
-        "url": "https://www.aibase.com/news/32712",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "eb2956c6d027f1114db40871fb10b483e46d2424",
+        "title": "Scale AI表示，在裁撤一个关键团队之际，公司做出了“艰难的决定” - Business Insider",
+        "url": "https://www.businessinsider.com/scale-ai-layoffs-frontier-data-jobs-reshapes-training-business-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_58767f83dbd6",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_9ea48d078ab8",
+      "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+      "primary_url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+      "source": "finance.yahoo.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
+          "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:49:40.431000Z"
         },
         {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b67808856c156d7d87d075febc85c91155a231d6",
+          "title": "比特币暴跌至42,000美元以下，量子计算股强势一周遭遇OpenAI传闻 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:53:31.365000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "finance.yahoo.com"
       ],
       "items": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
+          "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:49:40.431000Z"
         },
         {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b67808856c156d7d87d075febc85c91155a231d6",
+          "title": "比特币暴跌至42,000美元以下，量子计算股强势一周遭遇OpenAI传闻 - Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+          "source": "finance.yahoo.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:53:31.365000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7048,
-      "importance": 0.7048,
-      "importance_score": 0.7048,
+      "score": 0.5423,
+      "importance": 0.5423,
+      "importance_score": 0.5423,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3391,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9715,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:07:38.662675Z",
-      "latest_at": "2026-12-04T10:07:38.662675Z",
+      "earliest_at": "2026-12-05T02:53:31.365000Z",
+      "latest_at": "2026-12-05T09:49:40.431000Z",
       "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "d9d2c183e88e6339993da498480cf112fd7b6c67",
+        "title": "比特币暴跌至42,000美元以下，量子计算股的关键一周遭遇OpenAI传闻 - Yahoo Finance",
+        "url": "https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html",
+        "source": "finance.yahoo.com",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_7d7a21786d43",
-      "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-      "url": "https://www.aibase.com/news/32709",
-      "primary_url": "https://www.aibase.com/news/32709",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_bcd077b20f26",
+      "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "primary_url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "andonlabs.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/news/32709",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "andonlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:17:32.063000Z"
         },
         {
-          "id": "ad701c4df3e0ebaf968387d36b60a1be81f914bc",
-          "title": "仅激活 3B、部分能力媲美千亿模型：千问开源 Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/zh/news/32709",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "d004769c073ef2cd12c4991c0819565103f136d0",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试 / Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T01:02:50Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Hacker News · 24h最热",
+        "andonlabs.com"
       ],
       "items": [
         {
-          "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-          "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/news/32709",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "andonlabs.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:17:32.063000Z"
         },
         {
-          "id": "ad701c4df3e0ebaf968387d36b60a1be81f914bc",
-          "title": "仅激活 3B、部分能力媲美千亿模型：千问开源 Qwen4-35B-A3B，量化版单卡可跑",
-          "url": "https://www.aibase.com/zh/news/32709",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "d004769c073ef2cd12c4991c0819565103f136d0",
+          "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试 / Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T01:02:50Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7048,
-      "importance": 0.7048,
-      "importance_score": 0.7048,
+      "score": 0.5378,
+      "importance": 0.5378,
+      "importance_score": 0.5378,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3391,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9492,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:07:38.662675Z",
-      "latest_at": "2026-12-04T10:07:38.662675Z",
+      "earliest_at": "2026-12-05T01:02:50Z",
+      "latest_at": "2026-12-05T09:17:32.063000Z",
       "primary_item": {
-        "id": "0b929c217133683cc52e97f4b4601287cfec9cfd",
-        "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
-        "url": "https://www.aibase.com/news/32709",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "390c2bc30ddc99c43cdcb36472ddc60c1af1d324",
+        "title": "Make Me a Million-Bench：一个让 AI 在现实世界中创办公司的基准测试",
+        "url": "https://andonlabs.com/evals/mmm-bench",
+        "source": "andonlabs.com",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_b7edb99dddd2",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_adf0b0fa9efb",
+      "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "primary_url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "github.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T04:13:38.110000Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "be007adcd39a9c0a2006a4db77055b9ad16c8dae",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T01:56:13Z"
+        },
+        {
+          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
+          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://news.ycombinator.com/item?id=50769342",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T01:56:13Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T04:13:38.110000Z"
+        },
+        {
+          "id": "be007adcd39a9c0a2006a4db77055b9ad16c8dae",
+          "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T01:56:13Z"
+        },
+        {
+          "id": "842046970891ff11c4b4a8bf29dea2f8f6ab44d0",
+          "title": "OpenAI：光滑的四维庞加莱猜想被推翻 [pdf] / OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "url": "https://news.ycombinator.com/item?id=50769342",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T01:56:13Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5206,
+      "importance": 0.5206,
+      "importance_score": 0.5206,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7381,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T01:56:13Z",
+      "latest_at": "2026-12-05T04:13:38.110000Z",
+      "primary_item": {
+        "id": "89da2f0a9e350ba4c501a87b9f1796aa3dee1434",
+        "title": "OpenAI：光滑四维庞加莱猜想被推翻 [pdf]",
+        "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+        "source": "github.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5be331ecdca1",
+      "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "primary_url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "www.bbc.co.uk",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
+        },
+        {
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "BBC News",
+        "www.bbc.co.uk"
       ],
       "items": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T10:07:38.662675Z"
+          "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T06:53:27.828000Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "ab0f94d12c0b3709f2f349cc05c195e418b04ec6",
+          "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险 / Regulate AI worldwide or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T06:46:26Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.7048,
-      "importance": 0.7048,
-      "importance_score": 0.7048,
+      "score": 0.5178,
+      "importance": 0.5178,
+      "importance_score": 0.5178,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3391,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8491,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T10:07:38.662675Z",
-      "latest_at": "2026-12-04T10:07:38.662675Z",
+      "earliest_at": "2026-12-05T06:46:26Z",
+      "latest_at": "2026-12-05T06:53:27.828000Z",
       "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "55be2d460af1c794b57ecf1d5a54d88677f48344",
+        "title": "Anthropic投资者警告：全球监管AI，否则将面临灭绝风险",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+        "source": "www.bbc.co.uk",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e79d819d6915",
+      "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "primary_url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+      "source": "www.newscientist.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z"
+        },
+        {
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T22:01:24Z"
+        },
+        {
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://news.ycombinator.com/item?id=50767519",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T22:01:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.newscientist.com"
+      ],
+      "items": [
+        {
+          "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "www.newscientist.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:41:34.468000Z"
+        },
+        {
+          "id": "b09929d544200480bcf48b4531944d5408e8a70c",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-04T22:01:24Z"
+        },
+        {
+          "id": "f37f5f356161936fbf2d564762533e07050d31a7",
+          "title": "OpenAI 的矩阵乘法论文解决了计算机科学中的一个难题 / OpenAI's matrix multiplication paper solved a harder problem in computer science",
+          "url": "https://news.ycombinator.com/item?id=50767519",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-04T22:01:24Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5162,
+      "importance": 0.5162,
+      "importance_score": 0.5162,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7159,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T22:01:24Z",
+      "latest_at": "2026-12-05T03:41:34.468000Z",
+      "primary_item": {
+        "id": "8348d089d9b63d575a619ff51325ec11ab8b0c04",
+        "title": "OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题",
+        "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+        "source": "www.newscientist.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_a63a04832944",
+      "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
+      "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+      "primary_url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
+          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
+          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T10:05:52.178000Z"
+        },
+        {
+          "id": "053f104bcfa4f7ea1b5384fde2edb6a80924d015",
+          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。 / I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
+          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T09:07:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
+          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
+          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T10:05:52.178000Z"
+        },
+        {
+          "id": "053f104bcfa4f7ea1b5384fde2edb6a80924d015",
+          "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。 / I leaned on AI so heavily at work that I became deskilled. Here’s how I'm trying to reskill.",
+          "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T09:07:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5445,
+      "importance": 0.5445,
+      "importance_score": 0.5445,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9827,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T09:07:01Z",
+      "latest_at": "2026-12-05T10:05:52.178000Z",
+      "primary_item": {
+        "id": "2925faeafa8813df5082df1aa83ada3e6f1d3a9b",
+        "title": "我在工作中如此依赖 AI，以至于技能退化了。以下是我正在尝试如何提升技能。",
+        "url": "https://www.businessinsider.com/ai-deskilling-workplace-dependence-how-im-reskilling-2026-11",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_2ced144ca303",
+      "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+      "url": "https://echo.ls/dots-cwc",
+      "primary_url": "https://echo.ls/dots-cwc",
+      "source": "echo.ls",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z"
+        },
+        {
+          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T00:32:42Z"
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "echo.ls",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "echo.ls",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T02:05:36.752000Z"
+        },
+        {
+          "id": "d4ea1ebc351d3da06f47fba8e07bb8b758cbda29",
+          "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://echo.ls/dots-cwc",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T00:32:42Z"
+        },
+        {
+          "id": "6fce177f6079b48c7a460ac70030d69a6685589b",
+          "title": "无需我询问，我的 OpenAI Dot 就有了发现 / My OpenAI Dot made a discovery without me asking",
+          "url": "https://news.ycombinator.com/item?id=50768834",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-05T00:32:42Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5028,
+      "importance": 0.5028,
+      "importance_score": 0.5028,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6492,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T00:32:42Z",
+      "latest_at": "2026-12-05T02:05:36.752000Z",
+      "primary_item": {
+        "id": "47abbd198e7eeb3d20db0b2d423435c9fb9f30ef",
+        "title": "我的 OpenAI Dot 在我没有提出要求的情况下有了新发现",
+        "url": "https://echo.ls/dots-cwc",
+        "source": "echo.ls",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d2be09f8e73d",
+      "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+      "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "primary_url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+      "source": "New York Times",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
+          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T05:01:08Z"
+        },
+        {
+          "id": "65c93c0b094a2bab10a32cb9bb214082750df82b",
+          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T05:01:08Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "New York Times",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
+          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T05:01:08Z"
+        },
+        {
+          "id": "65c93c0b094a2bab10a32cb9bb214082750df82b",
+          "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T05:01:08Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5022,
+      "importance": 0.5022,
+      "importance_score": 0.5022,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7711,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T05:01:08Z",
+      "latest_at": "2026-12-05T05:01:08Z",
+      "primary_item": {
+        "id": "546e9e518c2954a8e971cd2e41955a23246739eb",
+        "title": "中美人工智能竞赛让世界各国旁观者倍感紧张 - The New York Times / U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
+        "url": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
+        "source": "New York Times",
+        "source_name": "TechURLs"
+      }
+    },
+    {
+      "story_id": "story_721c2c72d2b0",
+      "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
+      "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+      "primary_url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+      "source": "www.nytimes.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
+          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:09:41.234000Z"
+        },
+        {
+          "id": "042b63ffd5ba27400c16a207166f888d8f5d0ac8",
+          "title": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T20:22:24Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
+          "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T03:09:41.234000Z"
+        },
+        {
+          "id": "042b63ffd5ba27400c16a207166f888d8f5d0ac8",
+          "title": "据称，在人工智能的协助下，中国入侵了美国多个政府机构 - The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T20:22:24Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4867,
+      "importance": 0.4867,
+      "importance_score": 0.4867,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6937,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T20:22:24Z",
+      "latest_at": "2026-12-05T03:09:41.234000Z",
+      "primary_item": {
+        "id": "6269e499f7030e6bf21c5cfac1c6e5d01b8e3fae",
+        "title": "据称，在人工智能的帮助下，中国入侵了美国多个政府机构（赠阅文章）",
+        "url": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html?unlocked_article_code=1.VVE.nKRs.NOgTMjcV9dt6&smid=url-share",
+        "source": "www.nytimes.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_57b1990fab9c",
+      "title": "特朗普大力宣传台积电在美国投资建厂，以支持人工智能热潮",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "fbab94d794715bdd5c52e7dced00a1d00427bfcd",
+          "title": "特朗普大力宣传台积电在美国投资建厂，以支持人工智能热潮",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T01:50:09.493000Z"
+        },
+        {
+          "id": "5e7bb83b8029db64c9319e7a71e85e5ef9638ce5",
+          "title": "特朗普将宣传台积电工厂，英伟达丑闻给人工智能押注蒙上阴影",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T18:53:31.411000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "fbab94d794715bdd5c52e7dced00a1d00427bfcd",
+          "title": "特朗普大力宣传台积电在美国投资建厂，以支持人工智能热潮",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T01:50:09.493000Z"
+        },
+        {
+          "id": "5e7bb83b8029db64c9319e7a71e85e5ef9638ce5",
+          "title": "特朗普将宣传台积电工厂，英伟达丑闻给人工智能押注蒙上阴影",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-04T18:53:31.411000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.4757,
+      "importance": 0.4757,
+      "importance_score": 0.4757,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.6385,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-04T18:53:31.411000Z",
+      "latest_at": "2026-12-05T01:50:09.493000Z",
+      "primary_item": {
+        "id": "fbab94d794715bdd5c52e7dced00a1d00427bfcd",
+        "title": "特朗普大力宣传台积电在美国投资建厂，以支持人工智能热潮",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-to-tout-tsmc-plant-even-as-nvidia-scandal-clouds-ai-bet",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_0f0016f5afde",
+      "title": "约会应用不希望你的 AI 僚机去私信陌生人",
+      "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+      "primary_url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8105345d71ee25846a3618c052afb2d11e838406",
+          "title": "约会应用不希望你的 AI 僚机去私信陌生人",
+          "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:01:48.892000Z"
+        },
+        {
+          "id": "b94f9f07a2d32e1911197113e1729baa0577267c",
+          "title": "约会应用不希望你的 AI 僚机去私信陌生人 / Dating apps don't want your AI wingman sliding into a stranger's DMs",
+          "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T08:37:01Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "8105345d71ee25846a3618c052afb2d11e838406",
+          "title": "约会应用不希望你的 AI 僚机去私信陌生人",
+          "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T09:01:48.892000Z"
+        },
+        {
+          "id": "b94f9f07a2d32e1911197113e1729baa0577267c",
+          "title": "约会应用不希望你的 AI 僚机去私信陌生人 / Dating apps don't want your AI wingman sliding into a stranger's DMs",
+          "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T08:37:01Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5356,
+      "importance": 0.5356,
+      "importance_score": 0.5356,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9382,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T08:37:01Z",
+      "latest_at": "2026-12-05T09:01:48.892000Z",
+      "primary_item": {
+        "id": "8105345d71ee25846a3618c052afb2d11e838406",
+        "title": "约会应用不希望你的 AI 僚机去私信陌生人",
+        "url": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
       }
     }
   ]
