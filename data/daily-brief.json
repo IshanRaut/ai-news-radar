@@ -1,8 +1,88 @@
 {
-  "generated_at": "2026-12-24T21:05:51.994810Z",
+  "generated_at": "2026-12-25T01:34:45.189818Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
+    {
+      "story_id": "story_dfb311c67dcd",
+      "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+      "url": "https://www.aibase.com/news/33102",
+      "primary_url": "https://www.aibase.com/news/33102",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+          "url": "https://www.aibase.com/news/33102",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        },
+        {
+          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
+          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+          "url": "https://www.ithome.com/1/047/257.htm",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+          "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+          "url": "https://www.aibase.com/news/33102",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        },
+        {
+          "id": "3dcbb8c1c56643de8356a3895418d1ed57961479",
+          "title": "新加坡医疗系统遭 AI 网络攻击，约 110 万人信息泄露",
+          "url": "https://www.ithome.com/1/047/257.htm",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "276bf5016939dd900698686fe02af843e1bfa77a",
+        "title": "新加坡医疗系统疑遭 AI 攻击，约 110 万人信息泄露",
+        "url": "https://www.aibase.com/news/33102",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
     {
       "story_id": "story_5fd8303f088f",
       "title": "JetBrains Copilot 中的自动化 cron 触发器等 / Automations cron trigger and more in Copilot for JetBrains",
@@ -38,14 +118,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8604,
-      "importance": 0.8604,
-      "importance_score": 0.8604,
+      "score": 0.8231,
+      "importance": 0.8231,
+      "importance_score": 0.8231,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9371,
+        "recency": 0.7504,
         "story_heat": 0.0
       },
       "category": "official",
@@ -62,6 +142,126 @@
         "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_84cc3224c506",
+      "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+      "url": "https://aihot.news/daily/2026-12-25",
+      "primary_url": "https://aihot.news/daily/2026-12-25",
+      "source": "AIHOT",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "64e6117e57e53b8179c180a498d7702cd27178db",
+          "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "url": "https://aihot.news/daily/2026-12-25",
+          "source": "AIHOT",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-25T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIHOT"
+      ],
+      "items": [
+        {
+          "id": "64e6117e57e53b8179c180a498d7702cd27178db",
+          "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+          "url": "https://aihot.news/daily/2026-12-25",
+          "source": "AIHOT",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-25T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7988,
+      "importance": 0.7988,
+      "importance_score": 0.7988,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9342,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T00:00:00Z",
+      "latest_at": "2026-12-25T00:00:00Z",
+      "primary_item": {
+        "id": "64e6117e57e53b8179c180a498d7702cd27178db",
+        "title": "AIHOT 日报 · 2026-12-25 — 腾讯混元发布开源模型 Hy4.1 flash，220B 总参数 12B 激活，支持 1M 上下文",
+        "url": "https://aihot.news/daily/2026-12-25",
+        "source": "AIHOT",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_22069ddd10ac",
+      "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+      "url": "https://www.aibase.com/news/33104",
+      "primary_url": "https://www.aibase.com/news/33104",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+          "url": "https://www.aibase.com/news/33104",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+          "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+          "url": "https://www.aibase.com/news/33104",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "70adaefd6d3625abeed005ded04c5453f86fa094",
+        "title": "传Anthropic狂扫超212万册图书拆解扫描，Claude背后的数据焦虑浮出水面",
+        "url": "https://www.aibase.com/news/33104",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -99,14 +299,14 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7945,
-      "importance": 0.7945,
-      "importance_score": 0.7945,
+      "score": 0.7572,
+      "importance": 0.7572,
+      "importance_score": 0.7572,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9126,
+        "recency": 0.7259,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -122,6 +322,246 @@
         "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
         "source": "Ado Kukic",
         "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_12abd7169667",
+      "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+      "url": "https://www.aibase.com/news/33100",
+      "primary_url": "https://www.aibase.com/news/33100",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+          "url": "https://www.aibase.com/news/33100",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+          "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+          "url": "https://www.aibase.com/news/33100",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "c8a6d7470798fa3223e878c2046f6ad5930bcb4e",
+        "title": "年薪超 40 万美元招“校长”，OpenAI 要建 AI 转型学院",
+        "url": "https://www.aibase.com/news/33100",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_564905e350a3",
+      "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+      "url": "https://www.aibase.com/news/33101",
+      "primary_url": "https://www.aibase.com/news/33101",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+          "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+          "url": "https://www.aibase.com/news/33101",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+          "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+          "url": "https://www.aibase.com/news/33101",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "1393106625cefc8be3ca0dc0f75a0ae60505b99e",
+        "title": "消息称字节Seed大模型团队核心负责人吴永辉将离职",
+        "url": "https://www.aibase.com/news/33101",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_3882c6be144b",
+      "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+      "url": "https://www.aibase.com/news/33103",
+      "primary_url": "https://www.aibase.com/news/33103",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+          "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+          "url": "https://www.aibase.com/news/33103",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+          "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+          "url": "https://www.aibase.com/news/33103",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "93aa95c80c96e7bfb4efa2b7de62426f3a9bbee9",
+        "title": "砸 1640 亿美元建 4 大算力基地，马斯克扩张遭多地居民抵制",
+        "url": "https://www.aibase.com/news/33103",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_54ce5ee15eca",
+      "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+      "url": "https://www.aibase.com/news/33105",
+      "primary_url": "https://www.aibase.com/news/33105",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+          "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+          "url": "https://www.aibase.com/news/33105",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+          "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+          "url": "https://www.aibase.com/news/33105",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-25T01:34:45.189818Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-25T01:34:45.189818Z",
+      "latest_at": "2026-12-25T01:34:45.189818Z",
+      "primary_item": {
+        "id": "3c43d79ec7dac42402039991225d34af9b710fc4",
+        "title": "荷兰法院下令Meta停止销售智能眼镜，涉嫌违反GDPR隐私规定",
+        "url": "https://www.aibase.com/news/33105",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
@@ -159,20 +599,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7684,
-      "importance": 0.7684,
-      "importance_score": 0.7684,
+      "score": 0.731,
+      "importance": 0.731,
+      "importance_score": 0.731,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7818,
+        "recency": 0.595,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T15:51:36.978963Z",
       "latest_at": "2026-12-24T15:51:36.978963Z",
@@ -182,6 +621,103 @@
         "url": "https://www.aibase.com/news/33098",
         "source": "AIbase",
         "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_b37816112f40",
+      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "primary_url": "https://github.com/openai/codex/issues/70477",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T20:02:13Z"
+        },
+        {
+          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T20:02:13Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "github.com",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:19:49.511000Z"
+        },
+        {
+          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://github.com/openai/codex/issues/70477",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-24T20:02:13Z"
+        },
+        {
+          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
+          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+          "url": "https://news.ycombinator.com/item?id=51042083",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T20:02:13Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5376,
+      "importance": 0.5376,
+      "importance_score": 0.5376,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.823,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T20:02:13Z",
+      "latest_at": "2026-12-24T21:19:49.511000Z",
+      "primary_item": {
+        "id": "4b2ed4f636199350540c350d2a8f8418c857d71c",
+        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "source": "github.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -219,20 +755,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7684,
-      "importance": 0.7684,
-      "importance_score": 0.7684,
+      "score": 0.731,
+      "importance": 0.731,
+      "importance_score": 0.731,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7818,
+        "recency": 0.595,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-24T15:51:36.978963Z",
       "latest_at": "2026-12-24T15:51:36.978963Z",
@@ -245,62 +780,80 @@
       }
     },
     {
-      "story_id": "story_450c516fbaf7",
-      "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-      "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-      "primary_url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
+      "story_id": "story_a6231a97974c",
+      "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "primary_url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source": "www.theguardian.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-          "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-24T10:44:11Z"
+          "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+          "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:07:46.947000Z"
+        },
+        {
+          "id": "43eca268255167a191956106a4398825e9a3f16e",
+          "title": "特朗普称将批准限制中国获取先进 AI 芯片的措施 - The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:41:00Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "IT之家·人工智能"
+        "www.theguardian.com"
       ],
       "items": [
         {
-          "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-          "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-          "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-24T10:44:11Z"
+          "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+          "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T22:07:46.947000Z"
+        },
+        {
+          "id": "43eca268255167a191956106a4398825e9a3f16e",
+          "title": "特朗普称将批准限制中国获取先进 AI 芯片的措施 - The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "www.theguardian.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-24T21:41:00Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7257,
-      "importance": 0.7257,
-      "importance_score": 0.7257,
-      "importance_label": "行业动态",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5193,
+      "importance": 0.5193,
+      "importance_score": 0.5193,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5683,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8563,
+        "story_heat": 0.25
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-24T10:44:11Z",
-      "latest_at": "2026-12-24T10:44:11Z",
+      "earliest_at": "2026-12-24T21:41:00Z",
+      "latest_at": "2026-12-24T22:07:46.947000Z",
       "primary_item": {
-        "id": "6ffa855efbb416ef81add84659e6150601f761c9",
-        "title": "JFrog 披露 Hugging Face 假冒 Qwen4 模型投毒事件，聊天模板提示词诱导智能体执行恶意软件",
-        "url": "https://aihot.news/items/q1w8ecepaynjyod9t61ke40ok",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
+        "id": "a5ff6f88019054b116eaea0b5bd2d9d8c148f2c5",
+        "title": "特朗普称将批准打击中国获取先进AI芯片的行动",
+        "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+        "source": "www.theguardian.com",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -357,14 +910,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5455,
-      "importance": 0.5455,
-      "importance_score": 0.5455,
+      "score": 0.5081,
+      "importance": 0.5081,
+      "importance_score": 0.5081,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9874,
+        "recency": 0.8007,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -434,14 +987,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5455,
-      "importance": 0.5455,
-      "importance_score": 0.5455,
+      "score": 0.5081,
+      "importance": 0.5081,
+      "importance_score": 0.5081,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9874,
+        "recency": 0.8007,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -456,84 +1009,6 @@
         "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
         "source": "finance.yahoo.com",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b37816112f40",
-      "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "primary_url": "https://github.com/openai/codex/issues/70477",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T20:02:13Z"
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "url": "https://news.ycombinator.com/item?id=51042083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "url": "https://github.com/openai/codex/issues/70477",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T20:02:13Z"
-        },
-        {
-          "id": "d113e524c0a0244470ac42ca056ef0c1e3810fb8",
-          "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-          "url": "https://news.ycombinator.com/item?id=51042083",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T20:02:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5392,
-      "importance": 0.5392,
-      "importance_score": 0.5392,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9558,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T20:02:13Z",
-      "latest_at": "2026-12-24T20:02:13Z",
-      "primary_item": {
-        "id": "7c356843fb706f44a676bf0c0e8adb58a7a459c5",
-        "title": "OpenAI Codex 现在拒绝通过 MIDI、乐谱和代码创作原创音乐 / OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-        "url": "https://github.com/openai/codex/issues/70477",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
       }
     },
     {
@@ -589,14 +1064,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5322,
-      "importance": 0.5322,
-      "importance_score": 0.5322,
+      "score": 0.4949,
+      "importance": 0.4949,
+      "importance_score": 0.4949,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.921,
+        "recency": 0.7343,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -667,14 +1142,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5299,
-      "importance": 0.5299,
-      "importance_score": 0.5299,
+      "score": 0.4926,
+      "importance": 0.4926,
+      "importance_score": 0.4926,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9096,
+        "recency": 0.7229,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -745,14 +1220,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5299,
-      "importance": 0.5299,
-      "importance_score": 0.5299,
+      "score": 0.4926,
+      "importance": 0.4926,
+      "importance_score": 0.4926,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9095,
+        "recency": 0.7228,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -842,14 +1317,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5216,
-      "importance": 0.5216,
-      "importance_score": 0.5216,
+      "score": 0.4842,
+      "importance": 0.4842,
+      "importance_score": 0.4842,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.743,
+        "recency": 0.5562,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -920,14 +1395,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.51,
-      "importance": 0.51,
-      "importance_score": 0.51,
+      "score": 0.4726,
+      "importance": 0.4726,
+      "importance_score": 0.4726,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8098,
+        "recency": 0.623,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -942,608 +1417,6 @@
         "url": "https://loyal.ai/puli1.5",
         "source": "loyal.ai",
         "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_e2820020cd6d",
-      "title": "BerriAI / 莱特尔姆 / BerriAI / litellm",
-      "url": "https://github.com/BerriAI/litellm",
-      "primary_url": "https://github.com/BerriAI/litellm",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "c5cb1e24611c49eba055c5393a898535e73378a2",
-          "title": "BerriAI / 莱特尔姆 / BerriAI / litellm",
-          "url": "https://github.com/BerriAI/litellm",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "8e2986663c7f31f221cdc42578d7d767e3c346a2",
-          "title": "BerriAI / 莱特尔姆 / BerriAI /      litellm",
-          "url": "https://github.com/BerriAI/litellm",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "c5cb1e24611c49eba055c5393a898535e73378a2",
-          "title": "BerriAI / 莱特尔姆 / BerriAI / litellm",
-          "url": "https://github.com/BerriAI/litellm",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "8e2986663c7f31f221cdc42578d7d767e3c346a2",
-          "title": "BerriAI / 莱特尔姆 / BerriAI /      litellm",
-          "url": "https://github.com/BerriAI/litellm",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5044,
-      "importance": 0.5044,
-      "importance_score": 0.5044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7818,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T15:32:21.197000Z",
-      "latest_at": "2026-12-24T15:51:36.978963Z",
-      "primary_item": {
-        "id": "c5cb1e24611c49eba055c5393a898535e73378a2",
-        "title": "BerriAI / 莱特尔姆 / BerriAI / litellm",
-        "url": "https://github.com/BerriAI/litellm",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_d259095bd86a",
-      "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "primary_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "vectorwire.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9adef51e20a4e0f04364d77ed739575cab515116",
-          "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "vectorwire.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T12:31:52.125000Z"
-        },
-        {
-          "id": "65a62544cefc86947d7d91f3f7937cfe343d24b8",
-          "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司 / Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T11:33:09Z"
-        },
-        {
-          "id": "4fdff6eb9e084031a186c334afc5049445f1e823",
-          "title": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司 / Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://news.ycombinator.com/item?id=51036170",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T11:33:09Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "hackernews",
-        "vectorwire.ai"
-      ],
-      "items": [
-        {
-          "id": "9adef51e20a4e0f04364d77ed739575cab515116",
-          "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "vectorwire.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T12:31:52.125000Z"
-        },
-        {
-          "id": "65a62544cefc86947d7d91f3f7937cfe343d24b8",
-          "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司 / Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T11:33:09Z"
-        },
-        {
-          "id": "4fdff6eb9e084031a186c334afc5049445f1e823",
-          "title": "黄仁勋表示英伟达现在将成为一家前沿人工智能模型公司 / Jensen Huang says Nvidia will now be a frontier AI model company",
-          "url": "https://news.ycombinator.com/item?id=51036170",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T11:33:09Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5016,
-      "importance": 0.5016,
-      "importance_score": 0.5016,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6431,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T11:33:09Z",
-      "latest_at": "2026-12-24T12:31:52.125000Z",
-      "primary_item": {
-        "id": "9adef51e20a4e0f04364d77ed739575cab515116",
-        "title": "黄仁勋表示，英伟达如今将成为一家前沿人工智能模型公司",
-        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "source": "vectorwire.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_204b58f47b33",
-      "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable",
-      "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-      "primary_url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-      "source": "mashable.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "1e351e5994613f49c23bb91866e6e224e01a7743",
-          "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable",
-          "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-          "source": "mashable.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T13:35:55.383000Z"
-        },
-        {
-          "id": "1c346b8d7e975acd982a98c6ea88105e41dcd979",
-          "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable / Altman says AI models now smarter than people in important ways, calls for regulation",
-          "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-          "source": "Mashable",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T01:38:15Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Mashable",
-        "mashable.com"
-      ],
-      "items": [
-        {
-          "id": "1e351e5994613f49c23bb91866e6e224e01a7743",
-          "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable",
-          "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-          "source": "mashable.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T13:35:55.383000Z"
-        },
-        {
-          "id": "1c346b8d7e975acd982a98c6ea88105e41dcd979",
-          "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable / Altman says AI models now smarter than people in important ways, calls for regulation",
-          "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-          "source": "Mashable",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T01:38:15Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4855,
-      "importance": 0.4855,
-      "importance_score": 0.4855,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.6875,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T01:38:15Z",
-      "latest_at": "2026-12-24T13:35:55.383000Z",
-      "primary_item": {
-        "id": "1e351e5994613f49c23bb91866e6e224e01a7743",
-        "title": "奥特曼称，AI“模型如今在重要方面比人类更聪明”，呼吁加强监管 - Mashable",
-        "url": "https://mashable.com/tech/altman-ai-models-smarter-than-people-calls-regulation",
-        "source": "mashable.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_debfb7c8ec34",
-      "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "primary_url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-      "source": "www.reddit.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T09:51:38.165000Z"
-        },
-        {
-          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "6c55b26b5e1f5a7fc787ecd738ff36e6f236b16b",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / OpenAI just banned Codex from composing music through code",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "www.reddit.com"
-      ],
-      "items": [
-        {
-          "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "www.reddit.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T09:51:38.165000Z"
-        },
-        {
-          "id": "c4542af33a269209b060c97decd5a243cc7ce2e9",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "6c55b26b5e1f5a7fc787ecd738ff36e6f236b16b",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐吗？ / Did OpenAI just ban Codex from composing music through code?",
-          "url": "https://news.ycombinator.com/item?id=51033607",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T05:23:39Z"
-        },
-        {
-          "id": "e5a77afb70a9b18b0cbffdd23977d14d22e9c2ec",
-          "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？ / OpenAI just banned Codex from composing music through code",
-          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-24T05:23:39Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.5044,
-      "importance": 0.5044,
-      "importance_score": 0.5044,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.5318,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T05:23:39Z",
-      "latest_at": "2026-12-24T09:51:38.165000Z",
-      "primary_item": {
-        "id": "f687a56cbcb7be9250580f5f2aaa0332187e0062",
-        "title": "OpenAI 刚刚禁止 Codex 通过代码创作音乐了吗？",
-        "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music",
-        "source": "www.reddit.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_951e467dcf0c",
-      "title": "f/提示.聊天 / f / prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "primary_url": "https://github.com/f/prompts.chat",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "bfb655edc00393b82b38c0e984bfdae49158a0f9",
-          "title": "f/提示.聊天 / f / prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "a9b602c476cd096f585d22985a8f0107c7606f1d",
-          "title": "f/提示.聊天 / f /      prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "bfb655edc00393b82b38c0e984bfdae49158a0f9",
-          "title": "f/提示.聊天 / f / prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "a9b602c476cd096f585d22985a8f0107c7606f1d",
-          "title": "f/提示.聊天 / f /      prompts.chat",
-          "url": "https://github.com/f/prompts.chat",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5044,
-      "importance": 0.5044,
-      "importance_score": 0.5044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7818,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T15:32:21.197000Z",
-      "latest_at": "2026-12-24T15:51:36.978963Z",
-      "primary_item": {
-        "id": "bfb655edc00393b82b38c0e984bfdae49158a0f9",
-        "title": "f/提示.聊天 / f / prompts.chat",
-        "url": "https://github.com/f/prompts.chat",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_9647fb78edb3",
-      "title": "Rust 1.101",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-      "primary_url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "10d36e8bae61ff90ddbb23526c4fa490f44c75c9",
-          "title": "Rust 1.101",
-          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T14:10:34Z"
-        },
-        {
-          "id": "61b7ba3f49b2e75fdd5d1ed672598ce94d6490e2",
-          "title": "Rust 1.101.0",
-          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T14:10:34Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "10d36e8bae61ff90ddbb23526c4fa490f44c75c9",
-          "title": "Rust 1.101",
-          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T14:10:34Z"
-        },
-        {
-          "id": "61b7ba3f49b2e75fdd5d1ed672598ce94d6490e2",
-          "title": "Rust 1.101.0",
-          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-24T14:10:34Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4903,
-      "importance": 0.4903,
-      "importance_score": 0.4903,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7116,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T14:10:34Z",
-      "latest_at": "2026-12-24T14:10:34Z",
-      "primary_item": {
-        "id": "10d36e8bae61ff90ddbb23526c4fa490f44c75c9",
-        "title": "Rust 1.101",
-        "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_10ba719313a0",
-      "title": "人类/技能 / anthropics / skills",
-      "url": "https://github.com/anthropics/skills",
-      "primary_url": "https://github.com/anthropics/skills",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "9a4a51350167f6d0dc8186617f2504075e195c95",
-          "title": "人类/技能 / anthropics / skills",
-          "url": "https://github.com/anthropics/skills",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "33fd88a2cadacdc8cc864128f7d4f4a6402fe22f",
-          "title": "人类学/技能 / anthropics /      skills",
-          "url": "https://github.com/anthropics/skills",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "9a4a51350167f6d0dc8186617f2504075e195c95",
-          "title": "人类/技能 / anthropics / skills",
-          "url": "https://github.com/anthropics/skills",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "33fd88a2cadacdc8cc864128f7d4f4a6402fe22f",
-          "title": "人类学/技能 / anthropics /      skills",
-          "url": "https://github.com/anthropics/skills",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-24T15:32:21.197000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5044,
-      "importance": 0.5044,
-      "importance_score": 0.5044,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.7818,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-24T15:32:21.197000Z",
-      "latest_at": "2026-12-24T15:51:36.978963Z",
-      "primary_item": {
-        "id": "9a4a51350167f6d0dc8186617f2504075e195c95",
-        "title": "人类/技能 / anthropics / skills",
-        "url": "https://github.com/anthropics/skills",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
       }
     }
   ]
