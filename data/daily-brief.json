@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T08:17:57.249041Z",
+  "generated_at": "2026-12-26T15:05:41.798503Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 19,
   "items": [
     {
       "story_id": "story_47500a9d193b",
@@ -38,20 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
+      "score": 0.7471,
+      "importance": 0.7471,
+      "importance_score": 0.7471,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9587,
+        "recency": 0.6755,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-26T07:18:29Z",
       "latest_at": "2026-12-26T07:18:29Z",
@@ -98,20 +97,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7993,
-      "importance": 0.7993,
-      "importance_score": 0.7993,
+      "score": 0.7427,
+      "importance": 0.7427,
+      "importance_score": 0.7427,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9366,
+        "recency": 0.6535,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-26T06:46:41Z",
       "latest_at": "2026-12-26T06:46:41Z",
@@ -124,62 +122,333 @@
       }
     },
     {
-      "story_id": "story_a3e92247a1be",
-      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-      "primary_url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
+      "story_id": "story_bb4a0dfcbf9b",
+      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "www.science.org",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-25T23:40:43Z"
+          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:36:49.094000Z"
+        },
+        {
+          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T06:21:09Z"
+        },
+        {
+          "id": "148fec9b907bdad962a6bac9afba179f66642f13",
+          "title": "患者抗拒时，大语言模型放弃安全的医疗建议 - Science | AAAS",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T00:31:53.062000Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "IT之家·人工智能"
+        "Hacker News · 24h最热",
+        "www.science.org"
       ],
       "items": [
         {
-          "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-          "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-          "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-25T23:40:43Z"
+          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:36:49.094000Z"
+        },
+        {
+          "id": "51f88330eb8a85078d2695fc73fc0b4e966bbb21",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议 / Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T06:21:09Z"
+        },
+        {
+          "id": "148fec9b907bdad962a6bac9afba179f66642f13",
+          "title": "患者抗拒时，大语言模型放弃安全的医疗建议 - Science | AAAS",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556",
+          "source": "www.science.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T00:31:53.062000Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7402,
-      "importance": 0.7402,
-      "importance_score": 0.7402,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5607,
+      "importance": 0.5607,
+      "importance_score": 0.5607,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6408,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9383,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-25T23:40:43Z",
-      "latest_at": "2026-12-25T23:40:43Z",
+      "earliest_at": "2026-12-26T00:31:53.062000Z",
+      "latest_at": "2026-12-26T13:36:49.094000Z",
       "primary_item": {
-        "id": "90a88b9e748b65edc8de49d554f73ee94f970157",
-        "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-        "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
+        "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
+        "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "source": "www.science.org",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_7773ad411618",
+      "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "primary_url": "https://github.com/anthropics/claude-code-action",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
+          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:44:08.860000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
+          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T14:44:08.860000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T14:44:08.860000Z",
+      "latest_at": "2026-12-26T15:05:41.798503Z",
+      "primary_item": {
+        "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
+        "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
+        "url": "https://github.com/anthropics/claude-code-action",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_50a8c245c7a5",
+      "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+      "url": "https://news.ycombinator.com/item?id=51060903",
+      "primary_url": "https://news.ycombinator.com/item?id=51060903",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:51:26.433000Z"
+        },
+        {
+          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:37:46Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:51:26.433000Z"
+        },
+        {
+          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
+          "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？ / Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:37:46Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9484,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T13:37:46Z",
+      "latest_at": "2026-12-26T13:51:26.433000Z",
+      "primary_item": {
+        "id": "1611808b300726a94b5646175ee4b7061ede5cd8",
+        "title": "Ask HN: AI上一次诚实地回答你“我不知道”是什么时候？",
+        "url": "https://news.ycombinator.com/item?id=51060903",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_91a7fb9bf025",
+      "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "primary_url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "d2b59dbcf31c976e2fe8296ee479c7b8727c9a84",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:48:56Z"
+        },
+        {
+          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://news.ycombinator.com/item?id=51060978",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T13:48:56Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "d2b59dbcf31c976e2fe8296ee479c7b8727c9a84",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:48:56Z"
+        },
+        {
+          "id": "4cedc9f6cfe661f94d2100578c51a15bc28f96de",
+          "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://news.ycombinator.com/item?id=51060978",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T13:48:56Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5373,
+      "importance": 0.5373,
+      "importance_score": 0.5373,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9467,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T13:48:56Z",
+      "latest_at": "2026-12-26T13:48:56Z",
+      "primary_item": {
+        "id": "d2b59dbcf31c976e2fe8296ee479c7b8727c9a84",
+        "title": "德国配音演员担心被人工智能称为不复存在 / German voice actors who fear being dubbed out of existence by AI",
+        "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -255,14 +524,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5327,
-      "importance": 0.5327,
-      "importance_score": 0.5327,
+      "score": 0.476,
+      "importance": 0.476,
+      "importance_score": 0.476,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7984,
+        "recency": 0.5152,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -281,7 +550,7 @@
     },
     {
       "story_id": "story_bb89c164f006",
-      "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+      "title": "再见，独立黑客精神 / Goodbye, Indie Hacking",
       "url": "https://www.coryzue.com/writing/the-end-of-an-era",
       "primary_url": "https://www.coryzue.com/writing/the-end-of-an-era",
       "source": "Hacker News · 24h最热",
@@ -289,7 +558,7 @@
       "sources": [
         {
           "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
-          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "title": "再见，独立黑客精神 / Goodbye, Indie Hacking",
           "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -298,7 +567,7 @@
         },
         {
           "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
-          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "title": "再见，独立黑客精神 / Ten years of indie hacking, killed by AI",
           "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News",
           "source_name": "TechURLs",
@@ -314,7 +583,7 @@
       "items": [
         {
           "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
-          "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+          "title": "再见，独立黑客精神 / Goodbye, Indie Hacking",
           "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
@@ -323,7 +592,7 @@
         },
         {
           "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
-          "title": "十年独立黑客，被人工智能杀死 / Ten years of indie hacking, killed by AI",
+          "title": "再见，独立黑客精神 / Ten years of indie hacking, killed by AI",
           "url": "https://www.coryzue.com/writing/the-end-of-an-era",
           "source": "Hacker News",
           "source_name": "TechURLs",
@@ -333,14 +602,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5178,
-      "importance": 0.5178,
-      "importance_score": 0.5178,
+      "score": 0.4612,
+      "importance": 0.4612,
+      "importance_score": 0.4612,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8492,
+        "recency": 0.566,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -351,7 +620,7 @@
       "latest_at": "2026-12-26T04:40:48Z",
       "primary_item": {
         "id": "50ec6f7fdb7f736e5a3cc96b1021ace6b5acd5e0",
-        "title": "再见，独立黑客 / Goodbye, Indie Hacking",
+        "title": "再见，独立黑客精神 / Goodbye, Indie Hacking",
         "url": "https://www.coryzue.com/writing/the-end-of-an-era",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
@@ -410,14 +679,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5144,
-      "importance": 0.5144,
-      "importance_score": 0.5144,
+      "score": 0.4577,
+      "importance": 0.4577,
+      "importance_score": 0.4577,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8319,
+        "recency": 0.5487,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -507,14 +776,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4971,
-      "importance": 0.4971,
-      "importance_score": 0.4971,
+      "score": 0.4405,
+      "importance": 0.4405,
+      "importance_score": 0.4405,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6205,
+        "recency": 0.3374,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -585,14 +854,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4743,
-      "importance": 0.4743,
-      "importance_score": 0.4743,
+      "score": 0.4177,
+      "importance": 0.4177,
+      "importance_score": 0.4177,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.6317,
+        "recency": 0.3486,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -663,14 +932,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4632,
-      "importance": 0.4632,
-      "importance_score": 0.4632,
+      "score": 0.4066,
+      "importance": 0.4066,
+      "importance_score": 0.4066,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5761,
+        "recency": 0.2929,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -684,122 +953,6 @@
         "title": "Jev 1.16",
         "url": "https://typesafe.ai/blog/jev-1-16",
         "source": "typesafe.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2f7888b38015",
-      "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "primary_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source": "blog.remote-mcp.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3651c90dffd683f55280979bef491ed07ba66847",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "blog.remote-mcp.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.255000Z"
-        },
-        {
-          "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T14:59:14Z"
-        },
-        {
-          "id": "ed9f6d0089bd067008d46a7fd04afa2ad1c966fc",
-          "title": "Grug Brained AI 开发人员：LLM 附录 / The Grug Brained AI-Developer: An LLM Appendix",
-          "url": "https://news.ycombinator.com/item?id=51050198",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:59:14Z"
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "blog.remote-mcp.com",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "3651c90dffd683f55280979bef491ed07ba66847",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "blog.remote-mcp.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:27:39.255000Z"
-        },
-        {
-          "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T14:59:14Z"
-        },
-        {
-          "id": "ed9f6d0089bd067008d46a7fd04afa2ad1c966fc",
-          "title": "Grug Brained AI 开发人员：LLM 附录 / The Grug Brained AI-Developer: An LLM Appendix",
-          "url": "https://news.ycombinator.com/item?id=51050198",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:59:14Z"
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "《Grug 大脑 AI 开发者：大型语言模型附录》 / The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.4577,
-      "importance": 0.4577,
-      "importance_score": 0.4577,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2984,
-        "story_heat": 0.75
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:59:14Z",
-      "latest_at": "2026-12-25T15:27:39.255000Z",
-      "primary_item": {
-        "id": "3651c90dffd683f55280979bef491ed07ba66847",
-        "title": "《Grug 大脑 AI 开发者：大型语言模型附录》",
-        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-        "source": "blog.remote-mcp.com",
         "source_name": "Buzzing"
       }
     },
@@ -874,14 +1027,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.4571,
-      "importance": 0.4571,
-      "importance_score": 0.4571,
+      "score": 0.4005,
+      "importance": 0.4005,
+      "importance_score": 0.4005,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4206,
+        "recency": 0.1375,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -952,14 +1105,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4321,
-      "importance": 0.4321,
-      "importance_score": 0.4321,
+      "score": 0.3755,
+      "importance": 0.3755,
+      "importance_score": 0.3755,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.4206,
+        "recency": 0.1375,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1030,14 +1183,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4277,
-      "importance": 0.4277,
-      "importance_score": 0.4277,
+      "score": 0.3711,
+      "importance": 0.3711,
+      "importance_score": 0.3711,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3985,
+        "recency": 0.1153,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1108,14 +1261,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4233,
-      "importance": 0.4233,
-      "importance_score": 0.4233,
+      "score": 0.3666,
+      "importance": 0.3666,
+      "importance_score": 0.3666,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3763,
+        "recency": 0.0932,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1185,14 +1338,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4148,
-      "importance": 0.4148,
-      "importance_score": 0.4148,
+      "score": 0.3581,
+      "importance": 0.3581,
+      "importance_score": 0.3581,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3338,
+        "recency": 0.0506,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1207,238 +1360,6 @@
         "url": "https://www.producthunt.com/products/chatgpt",
         "source": "Product Hunt · 今日新产品",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_4f2ac1f04158",
-      "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "primary_url": "https://news.ycombinator.com/item?id=51050528",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:43:43.314000Z"
-        },
-        {
-          "id": "7416a439dafc04740e29fa41783fd971caf8c25e",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:34:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "hackernews",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T15:43:43.314000Z"
-        },
-        {
-          "id": "7416a439dafc04740e29fa41783fd971caf8c25e",
-          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:34:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4099,
-      "importance": 0.4099,
-      "importance_score": 0.4099,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3096,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T15:34:21Z",
-      "latest_at": "2026-12-25T15:43:43.314000Z",
-      "primary_item": {
-        "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
-        "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
-        "url": "https://news.ycombinator.com/item?id=51050528",
-        "source": "news.ycombinator.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_98e5e8f9afb2",
-      "title": "教宗良就人工智能和全球战争发出圣诞“警钟” - Reuters",
-      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-      "primary_url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-      "source": "www.reuters.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "09cfdd208144bf3b83ae34622f9ea32995a1ca78",
-          "title": "教宗良就人工智能和全球战争发出圣诞“警钟” - Reuters",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:39:42.109000Z"
-        },
-        {
-          "id": "473e538680e77fe56b6cc4334d63f32e61fc6fbb",
-          "title": "教皇利奥就人工智能和全球战争发出圣诞“警醒”呼吁 - Reuters",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:39:41.886000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.reuters.com"
-      ],
-      "items": [
-        {
-          "id": "09cfdd208144bf3b83ae34622f9ea32995a1ca78",
-          "title": "教宗良就人工智能和全球战争发出圣诞“警钟” - Reuters",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:39:42.109000Z"
-        },
-        {
-          "id": "473e538680e77fe56b6cc4334d63f32e61fc6fbb",
-          "title": "教皇利奥就人工智能和全球战争发出圣诞“警醒”呼吁 - Reuters",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-          "source": "www.reuters.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:39:41.886000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.401,
-      "importance": 0.401,
-      "importance_score": 0.401,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2651,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:39:41.886000Z",
-      "latest_at": "2026-12-25T14:39:42.109000Z",
-      "primary_item": {
-        "id": "09cfdd208144bf3b83ae34622f9ea32995a1ca78",
-        "title": "教宗良就人工智能和全球战争发出圣诞“警钟” - Reuters",
-        "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-        "source": "www.reuters.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_bdbf6b6941e7",
-      "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严构成的挑战 - AP News",
-      "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-      "primary_url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-      "source": "apnews.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bae377002adb9e47a9a6b56e78d252a84cc8de42",
-          "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严构成的挑战 - AP News",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:23:46.589000Z"
-        },
-        {
-          "id": "a767a8420773143eeb30deeea8d8d1f2875513a3",
-          "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:23:46.110000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "apnews.com"
-      ],
-      "items": [
-        {
-          "id": "bae377002adb9e47a9a6b56e78d252a84cc8de42",
-          "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严构成的挑战 - AP News",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:23:46.589000Z"
-        },
-        {
-          "id": "a767a8420773143eeb30deeea8d8d1f2875513a3",
-          "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "source": "apnews.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:23:46.110000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3988,
-      "importance": 0.3988,
-      "importance_score": 0.3988,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.254,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-25T14:23:46.110000Z",
-      "latest_at": "2026-12-25T14:23:46.589000Z",
-      "primary_item": {
-        "id": "bae377002adb9e47a9a6b56e78d252a84cc8de42",
-        "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严构成的挑战 - AP News",
-        "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-        "source": "apnews.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1495,14 +1416,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4254,
-      "importance": 0.4254,
-      "importance_score": 0.4254,
+      "score": 0.3688,
+      "importance": 0.3688,
+      "importance_score": 0.3688,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.3871,
+        "recency": 0.1039,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1520,80 +1441,80 @@
       }
     },
     {
-      "story_id": "story_e47902908768",
-      "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "primary_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "source": "www.businessinsider.com",
+      "story_id": "story_4f2ac1f04158",
+      "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "primary_url": "https://news.ycombinator.com/item?id=51050528",
+      "source": "news.ycombinator.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
+          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
+          "published_at": "2026-12-25T15:43:43.314000Z"
         },
         {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
+          "id": "7416a439dafc04740e29fa41783fd971caf8c25e",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T15:34:21Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
+        "hackernews",
+        "news.ycombinator.com"
       ],
       "items": [
         {
-          "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "www.businessinsider.com",
+          "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-25T13:35:42.791000Z"
+          "published_at": "2026-12-25T15:43:43.314000Z"
         },
         {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider / Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
+          "id": "7416a439dafc04740e29fa41783fd971caf8c25e",
+          "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？ / Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-25T15:34:21Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.3921,
-      "importance": 0.3921,
-      "importance_score": 0.3921,
+      "score": 0.3533,
+      "importance": 0.3533,
+      "importance_score": 0.3533,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.2207,
+        "recency": 0.0264,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-25T11:23:20Z",
-      "latest_at": "2026-12-25T13:35:42.791000Z",
+      "earliest_at": "2026-12-25T15:34:21Z",
+      "latest_at": "2026-12-25T15:43:43.314000Z",
       "primary_item": {
-        "id": "82026f3c7834abb42423f91eb735ef6f6faa07ec",
-        "title": "法庭文件显示，Meta 每年花费“超过 1 亿美元”，为 AI 授权新闻内容 - Business Insider",
-        "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-        "source": "www.businessinsider.com",
+        "id": "9e903ed2e2440fa6625c4fd9964ed4a8073b5518",
+        "title": "Ask HN: Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境？",
+        "url": "https://news.ycombinator.com/item?id=51050528",
+        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     }
