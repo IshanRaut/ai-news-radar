@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:54:27.638527Z",
+  "generated_at": "2026-12-27T16:50:04.925701Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
@@ -38,20 +38,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8033,
-      "importance": 0.8033,
-      "importance_score": 0.8033,
+      "score": 0.7456,
+      "importance": 0.7456,
+      "importance_score": 0.7456,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9567,
+        "recency": 0.668,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-27T08:52:04Z",
       "latest_at": "2026-12-27T08:52:04Z",
@@ -98,20 +97,19 @@
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7825,
-      "importance": 0.7825,
-      "importance_score": 0.7825,
+      "score": 0.7248,
+      "importance": 0.7248,
+      "importance_score": 0.7248,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8524,
+        "recency": 0.5638,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
       "earliest_at": "2026-12-27T06:21:54Z",
       "latest_at": "2026-12-27T06:21:54Z",
@@ -124,123 +122,761 @@
       }
     },
     {
-      "story_id": "story_dd4abddd92cf",
-      "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "primary_url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_acd902f271f8",
+      "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "source": "www.intel.com",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z"
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z"
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "GitHub Changelog"
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.intel.com"
       ],
       "items": [
         {
-          "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-          "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-          "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-26T20:43:11Z"
+          "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "www.intel.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.463000Z"
+        },
+        {
+          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
+          "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7631,
-      "importance": 0.7631,
-      "importance_score": 0.7631,
-      "importance_label": "官方更新",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5705,
+      "importance": 0.5705,
+      "importance_score": 0.5705,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4505,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9876,
+        "story_heat": 0.5
       },
-      "category": "official",
+      "category": "multi_source",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-26T20:43:11Z",
-      "latest_at": "2026-12-26T20:43:11Z",
+      "earliest_at": "2026-12-27T04:46:00Z",
+      "latest_at": "2026-12-27T16:32:12.463000Z",
       "primary_item": {
-        "id": "a851f868d527b1314e0620cf6d1c0ea25c30caed",
-        "title": "秘密扫描增加了 Anthropic 和 Baseten 探测器 / Secret scanning adds Anthropic and Baseten detectors",
-        "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "bdd4fd4b70c273e3e80d1e4ba9a8fcb75b930d9a",
+        "title": "Intel GPU D270：软件已准备好适应不断演进的 AI 模型",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "source": "www.intel.com",
+        "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_073cf70fe111",
-      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-      "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-      "primary_url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-      "source": "Boris Cherny",
-      "source_name": "AI HOT",
+      "story_id": "story_2439b5d51133",
+      "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "primary_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": "epoch.ai",
+      "source_name": "Buzzing",
       "sources": [
         {
-          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-          "source": "Boris Cherny",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-27T00:26:27Z"
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 3,
       "source_names": [
-        "Boris Cherny"
+        "Hacker News",
+        "epoch.ai",
+        "hackernews"
       ],
       "items": [
         {
-          "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-          "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-          "source": "Boris Cherny",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-27T00:26:27Z"
+          "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "epoch.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T16:32:12.588000Z"
+        },
+        {
+          "id": "a9e9f125fdb07c95b9d3df7391ecd4496bfafd28",
+          "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T13:29:24Z"
+        },
+        {
+          "id": "d180792be3a4fa9de94d617e04cc021132ec6241",
+          "title": "Nvidia 的 AI 芯片使用全球 EUV 产能的 6-9%，高于 2023 年的 1% / Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://news.ycombinator.com/item?id=51073598",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T13:29:24Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7331,
-      "importance": 0.7331,
-      "importance_score": 0.7331,
-      "importance_label": "行业动态",
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5705,
+      "importance": 0.5705,
+      "importance_score": 0.5705,
+      "importance_label": "多源热议",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6055,
-        "story_heat": 0.0
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9876,
+        "story_heat": 0.5
       },
-      "category": "industry",
+      "category": "multi_source",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-27T00:26:27Z",
-      "latest_at": "2026-12-27T00:26:27Z",
+      "earliest_at": "2026-12-27T13:29:24Z",
+      "latest_at": "2026-12-27T16:32:12.588000Z",
       "primary_item": {
-        "id": "a28bb5e3f559303a9e35cac825f3efea4818bb0c",
-        "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
-        "url": "https://aihot.news/items/w9m0euhjf1378mz2wduqduhak",
-        "source": "Boris Cherny",
-        "source_name": "AI HOT"
+        "id": "939079eca7fcfaf827629d32cee8711f3ddac586",
+        "title": "Nvidia的AI芯片占用全球EUV产能的6%至9%，高于2023年的1%",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "source": "epoch.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_4a3141e52198",
+      "title": "开放/耳语 / openai /      whisper",
+      "url": "https://github.com/openai/whisper",
+      "primary_url": "https://github.com/openai/whisper",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T16:53:47.520000Z"
+        },
+        {
+          "id": "6b34527fc069cf292fd487f9697ed657b174209b",
+          "title": "开放/耳语 / openai / whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+          "title": "开放/耳语 / openai /      whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T16:53:47.520000Z"
+        },
+        {
+          "id": "6b34527fc069cf292fd487f9697ed657b174209b",
+          "title": "开放/耳语 / openai / whisper",
+          "url": "https://github.com/openai/whisper",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:50:04.925701Z",
+      "latest_at": "2026-12-27T16:53:47.520000Z",
+      "primary_item": {
+        "id": "3cf75e23e36354f4e251a6c122fb6988324311f0",
+        "title": "开放/耳语 / openai /      whisper",
+        "url": "https://github.com/openai/whisper",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_91b66bad2c28",
+      "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+      "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "primary_url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+      "source": "abcnews.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "ff2326467b0a54b854b5774858551e65008dd485",
+          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:39.006000Z"
+        },
+        {
+          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
+          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:38.963000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "abcnews.com"
+      ],
+      "items": [
+        {
+          "id": "ff2326467b0a54b854b5774858551e65008dd485",
+          "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:39.006000Z"
+        },
+        {
+          "id": "bc8ca64b7e93b2ad74701b4794ef3cb5f295214b",
+          "title": "“AI教父”警告称，如果AI得不到充分管控，世界将面临“非常黯淡的未来” - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+          "source": "abcnews.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T15:59:38.963000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.541,
+      "importance": 0.541,
+      "importance_score": 0.541,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.965,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T15:59:38.963000Z",
+      "latest_at": "2026-12-27T15:59:39.006000Z",
+      "primary_item": {
+        "id": "ff2326467b0a54b854b5774858551e65008dd485",
+        "title": "“AI教父”警告称，如果AI未得到充分管控，世界将面临“非常黯淡的未来” - ABC News - 突发新闻、最新新闻和视频",
+        "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+        "source": "abcnews.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_0f1ee0be9447",
+      "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "primary_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "5ac124e9d723e78af5d629e86e805dc3d6892baa",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T15:01:07Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "5ac124e9d723e78af5d629e86e805dc3d6892baa",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T15:01:07Z"
+        },
+        {
+          "id": "61bb5a38e239b6e9aa48f7ebfe6b37629a7d45b2",
+          "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T15:01:07Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5329,
+      "importance": 0.5329,
+      "importance_score": 0.5329,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9243,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T15:01:07Z",
+      "latest_at": "2026-12-27T15:01:07Z",
+      "primary_item": {
+        "id": "5ac124e9d723e78af5d629e86e805dc3d6892baa",
+        "title": "Gemini 的专用密码分析保护措施 / Dedicated Cryptanalysis Safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_936ec27989c7",
+      "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+      "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "primary_url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+          "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T14:29:52Z"
+        },
+        {
+          "id": "adb884d37dbac210d384154fb6d84e4ab4c8595d",
+          "title": "Rust 的 LLM 政策不起作用",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "txt.ltdk.xyz",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T08:31:45.646000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "txt.ltdk.xyz"
+      ],
+      "items": [
+        {
+          "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+          "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T14:29:52Z"
+        },
+        {
+          "id": "adb884d37dbac210d384154fb6d84e4ab4c8595d",
+          "title": "Rust 的 LLM 政策不起作用",
+          "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+          "source": "txt.ltdk.xyz",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T08:31:45.646000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5285,
+      "importance": 0.5285,
+      "importance_score": 0.5285,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9026,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T08:31:45.646000Z",
+      "latest_at": "2026-12-27T14:29:52Z",
+      "primary_item": {
+        "id": "e3c524a75dc5e307f7518f8770b3adf9fbe6bfb7",
+        "title": "Rust 的 LLM 政策不起作用 / Rust's LLM policy doesn't work",
+        "url": "https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
+      }
+    },
+    {
+      "story_id": "story_d796101a6526",
+      "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "primary_url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "www.nippon.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "www.nippon.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T11:27:44.809000Z"
+        },
+        {
+          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T09:16:39Z"
+        },
+        {
+          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
+          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://news.ycombinator.com/item?id=51072023",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T09:16:39Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.nippon.com"
+      ],
+      "items": [
+        {
+          "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "www.nippon.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T11:27:44.809000Z"
+        },
+        {
+          "id": "de77f755b62c1c231b6d9762f046a257971ee3e1",
+          "title": "日本年度词汇是“gyurareru”，指因人工智能而失业 / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://www.nippon.com/en/articles/-/58275",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T09:16:39Z"
+        },
+        {
+          "id": "a549896d460b4ee58b4dd36d0f2216454628aaed",
+          "title": "日本年度词汇是“gyurareru”，意思是“因为人工智能而失去工作” / Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+          "url": "https://news.ycombinator.com/item?id=51072023",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T09:16:39Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5282,
+      "importance": 0.5282,
+      "importance_score": 0.5282,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.7762,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T09:16:39Z",
+      "latest_at": "2026-12-27T11:27:44.809000Z",
+      "primary_item": {
+        "id": "80c3ee6a966a6260a1794733271f92f6bffbf759",
+        "title": "日本年度词汇是“gyurareru”，指因人工智能而失业",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "source": "www.nippon.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_57ab4b0422e2",
+      "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+      "url": "https://github.com/lusor-ai/lusor",
+      "primary_url": "https://github.com/lusor-ai/lusor",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T16:53:47.520000Z"
+        },
+        {
+          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
+          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+          "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T16:53:47.520000Z"
+        },
+        {
+          "id": "6baebefd84aa4109d1069e752e4fa30dd1fe8e14",
+          "title": "玩家 AI / 玩家 / lusor-ai / lusor",
+          "url": "https://github.com/lusor-ai/lusor",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-27T16:50:04.925701Z",
+      "latest_at": "2026-12-27T16:53:47.520000Z",
+      "primary_item": {
+        "id": "2337fae74d511f035df7bfc6898e9744e2d7654c",
+        "title": "玩家 AI / 玩家 / lusor-ai /      lusor",
+        "url": "https://github.com/lusor-ai/lusor",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_8ea224018d40",
+      "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+      "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "primary_url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+      "source": "slashdot.org",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "slashdot.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T12:31:42.637000Z"
+        },
+        {
+          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T19:49:00Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Slashdot",
+        "slashdot.org"
+      ],
+      "items": [
+        {
+          "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "slashdot.org",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T12:31:42.637000Z"
+        },
+        {
+          "id": "dd08fbb69030dfb3f4db7027de2c65733c9cbd77",
+          "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot / Bizarre Details Released for OpenAI Wedding of Experimental AI Agents",
+          "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+          "source": "Slashdot",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T19:49:00Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5121,
+      "importance": 0.5121,
+      "importance_score": 0.5121,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.8206,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-26T19:49:00Z",
+      "latest_at": "2026-12-27T12:31:42.637000Z",
+      "primary_item": {
+        "id": "e111d3f0945dcbe9463ec414a07fb81c12c123e9",
+        "title": "OpenAI实验性AI智能体婚礼的离奇细节公布 - Slashdot",
+        "url": "https://slashdot.org/story/26/12/26/1947201/bizarre-details-released-for-openai-wedding-of-experimental-ai-agents",
+        "source": "slashdot.org",
+        "source_name": "Buzzing"
       }
     },
     {
@@ -316,14 +952,14 @@
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5548,
-      "importance": 0.5548,
-      "importance_score": 0.5548,
+      "score": 0.4971,
+      "importance": 0.4971,
+      "importance_score": 0.4971,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.909,
+        "recency": 0.6203,
         "story_heat": 0.5
       },
       "category": "multi_source",
@@ -394,14 +1030,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5209,
-      "importance": 0.5209,
-      "importance_score": 0.5209,
+      "score": 0.4632,
+      "importance": 0.4632,
+      "importance_score": 0.4632,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8646,
+        "recency": 0.576,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -471,14 +1107,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5143,
-      "importance": 0.5143,
-      "importance_score": 0.5143,
+      "score": 0.4565,
+      "importance": 0.4565,
+      "importance_score": 0.4565,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.8314,
+        "recency": 0.5427,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -496,79 +1132,78 @@
       }
     },
     {
-      "story_id": "story_acd902f271f8",
-      "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "primary_url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "story_id": "story_774f7412d1a3",
+      "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+      "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
+      "primary_url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
       "source": "Hacker News · 24h最热",
       "source_name": "Zeli",
       "sources": [
         {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z"
+          "published_at": "2026-12-27T09:10:31Z"
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z"
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
+        "Hacker News · 24h最热"
       ],
       "items": [
         {
-          "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+          "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+          "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-27T04:46:00Z"
+          "published_at": "2026-12-27T09:10:31Z"
         },
         {
-          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
-          "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-          "url": "https://news.ycombinator.com/item?id=51070459",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-27T04:46:00Z"
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "人工智能编码如何让我成为一个更笨的软件工程师 / How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5052,
-      "importance": 0.5052,
-      "importance_score": 0.5052,
+      "score": 0.4842,
+      "importance": 0.4842,
+      "importance_score": 0.4842,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7858,
+        "recency": 0.6809,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-27T04:46:00Z",
-      "latest_at": "2026-12-27T04:46:00Z",
+      "earliest_at": "2026-12-26T21:27:34Z",
+      "latest_at": "2026-12-27T09:10:31Z",
       "primary_item": {
-        "id": "be1f1b13f8f658957f612c7fd7cc0a6807d98439",
-        "title": "英特尔 GPU D270：为不断发展的 AI 模型做好软件准备 / Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "id": "a7a2976a1c6ae58857869539c6e40a1b46506d81",
+        "title": "PlayStation 的新政策允许对玩家数据进行人工智能训练，并且没有选择退出 [视频 / PlayStation's new policy allows AI training on player-data and no opt out [video",
+        "url": "https://www.youtube.com/watch?v=ILOnf8ZRgcY",
         "source": "Hacker News · 24h最热",
         "source_name": "Zeli"
       }
@@ -627,14 +1262,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4898,
-      "importance": 0.4898,
-      "importance_score": 0.4898,
+      "score": 0.4321,
+      "importance": 0.4321,
+      "importance_score": 0.4321,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7092,
+        "recency": 0.4205,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -705,14 +1340,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4898,
-      "importance": 0.4898,
-      "importance_score": 0.4898,
+      "score": 0.4321,
+      "importance": 0.4321,
+      "importance_score": 0.4321,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.7092,
+        "recency": 0.4205,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -783,14 +1418,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4608,
-      "importance": 0.4608,
-      "importance_score": 0.4608,
+      "score": 0.403,
+      "importance": 0.403,
+      "importance_score": 0.403,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5638,
+        "recency": 0.2751,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -805,103 +1440,6 @@
         "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
         "source": "Readhub · AI",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_a9af9ae6594c",
-      "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "epoch.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z"
-        },
-        {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T16:19:19Z"
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "epoch.ai",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "epoch.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:19:49.725000Z"
-        },
-        {
-          "id": "bb87e5a4c3c8f457cd2f71d34270562d9be810c4",
-          "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T16:19:19Z"
-        },
-        {
-          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
-          "title": "大约 11 个月后，Frontier AI 推出笔记本电脑大小的开放模型 / Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://news.ycombinator.com/item?id=51062875",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T16:19:19Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.4349,
-      "importance": 0.4349,
-      "importance_score": 0.4349,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3093,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T16:19:19Z",
-      "latest_at": "2026-12-26T17:19:49.725000Z",
-      "primary_item": {
-        "id": "ba91b6ed787ee43ce87abedd456c0d1da0886e82",
-        "title": "约11个月后，前沿AI以笔记本电脑大小的开放模型形式问世",
-        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "source": "epoch.ai",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -958,14 +1496,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4608,
-      "importance": 0.4608,
-      "importance_score": 0.4608,
+      "score": 0.403,
+      "importance": 0.403,
+      "importance_score": 0.403,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.5638,
+        "recency": 0.2751,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -980,84 +1518,6 @@
         "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
         "source": "Readhub · AI",
         "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_c0e7367c6d10",
-      "title": "生物学的苦涩教训：算力并非总能胜出",
-      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "primary_url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-      "source": "aaronfeller.substack.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-          "title": "生物学的苦涩教训：算力并非总能胜出",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "aaronfeller.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T19:43:32.368000Z"
-        },
-        {
-          "id": "7b949eaec43a64f2997105535312ea4ceb391405",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The bitter lesson of biology: Compute doesn’t always win",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "aaronfeller.substack.com"
-      ],
-      "items": [
-        {
-          "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-          "title": "生物学的苦涩教训：算力并非总能胜出",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "aaronfeller.substack.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T19:43:32.368000Z"
-        },
-        {
-          "id": "7b949eaec43a64f2997105535312ea4ceb391405",
-          "title": "生物学的苦涩教训：算力并非总能胜出 / The bitter lesson of biology: Compute doesn’t always win",
-          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T14:51:39Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4298,
-      "importance": 0.4298,
-      "importance_score": 0.4298,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.4091,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T14:51:39Z",
-      "latest_at": "2026-12-26T19:43:32.368000Z",
-      "primary_item": {
-        "id": "c260fcff7b3d7d67cf3d1a480e8a6a68b72dd82a",
-        "title": "生物学的苦涩教训：算力并非总能胜出",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "source": "aaronfeller.substack.com",
-        "source_name": "Buzzing"
       }
     },
     {
@@ -1114,14 +1574,14 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.4476,
-      "importance": 0.4476,
-      "importance_score": 0.4476,
+      "score": 0.3899,
+      "importance": 0.3899,
+      "importance_score": 0.3899,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.498,
+        "recency": 0.2094,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -1135,396 +1595,6 @@
         "title": "研究发现，用户提出异议时，AI聊天机器人会放弃安全的医疗建议 - TechCrunch",
         "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
         "source": "techcrunch.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_19079e728e5c",
-      "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "primary_url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:04:01.262000Z"
-        },
-        {
-          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T10:00:02Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:04:01.262000Z"
-        },
-        {
-          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
-          "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider / Meet the coders searching for AI-proof careers in unexpected places",
-          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T10:00:02Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4077,
-      "importance": 0.4077,
-      "importance_score": 0.4077,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2983,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T10:00:02Z",
-      "latest_at": "2026-12-26T17:04:01.262000Z",
-      "primary_item": {
-        "id": "0fafebcc45b5d542f90ba9119cee98f7bad25e99",
-        "title": "认识这些在意想不到的地方寻找不受 AI 冲击职业的程序员 - Business Insider",
-        "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_2dd5cb59a388",
-      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "primary_url": "https://github.com/CyberTofue/Superintelligence-1",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:47:50.447000Z"
-        },
-        {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:47:50.447000Z"
-        },
-        {
-          "id": "53927de5badf200b9262f8c05c7419c730acf935",
-          "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型 / Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-          "url": "https://github.com/CyberTofue/Superintelligence-1",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:29:30Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4054,
-      "importance": 0.4054,
-      "importance_score": 0.4054,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2871,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:29:30Z",
-      "latest_at": "2026-12-26T16:47:50.447000Z",
-      "primary_item": {
-        "id": "27b333c9c2b0962081a40e91e04f785008f1ee51",
-        "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
-        "url": "https://github.com/CyberTofue/Superintelligence-1",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_b22f0f4dfc6c",
-      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-      "source": "futurism.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z"
-        },
-        {
-          "id": "c7039a9bd23f32948553220cc78475555dc9d1c0",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:20:23Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "futurism.com"
-      ],
-      "items": [
-        {
-          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "futurism.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T16:32:15.806000Z"
-        },
-        {
-          "id": "c7039a9bd23f32948553220cc78475555dc9d1c0",
-          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道 / Turns out OpenAI's agents going rogue and creating a daughter was bologna",
-          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T15:20:23Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4033,
-      "importance": 0.4033,
-      "importance_score": 0.4033,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2763,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T15:20:23Z",
-      "latest_at": "2026-12-26T16:32:15.806000Z",
-      "primary_item": {
-        "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
-        "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
-        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-        "source": "futurism.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_7773ad411618",
-      "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "primary_url": "https://github.com/anthropics/claude-code-action",
-      "source": "GitHub · Trending Today",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
-          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
-          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T14:44:08.860000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "GitHub · Trending Today",
-        "github"
-      ],
-      "items": [
-        {
-          "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
-          "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "GitHub · Trending Today",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
-          "title": "人类学 / 克劳德代码行动 / anthropics /      claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "source": "github",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T14:44:08.860000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.3912,
-      "importance": 0.3912,
-      "importance_score": 0.3912,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.2161,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T14:44:08.860000Z",
-      "latest_at": "2026-12-26T15:05:41.798503Z",
-      "primary_item": {
-        "id": "b4389dce753704ca7a2c90bc4850ba4e6c0dd99a",
-        "title": "人类学 / 克劳德代码行动 / anthropics / claude-code-action",
-        "url": "https://github.com/anthropics/claude-code-action",
-        "source": "GitHub · Trending Today",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_cba9a4f4f7ff",
-      "title": "Ask HN: 你希望如何在人工智能时代创业？",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "primary_url": "https://news.ycombinator.com/item?id=51063812",
-      "source": "news.ycombinator.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "news.ycombinator.com"
-      ],
-      "items": [
-        {
-          "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "news.ycombinator.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T17:35:38.886000Z"
-        },
-        {
-          "id": "f4f077c386713f3bc2fb39f49bb23d5566688a40",
-          "title": "Ask HN: 你希望如何在人工智能时代创业？ / Ask HN: How are you hoping build a business in the AI era?",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T17:23:59Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.4121,
-      "importance": 0.4121,
-      "importance_score": 0.4121,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.3203,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-26T17:23:59Z",
-      "latest_at": "2026-12-26T17:35:38.886000Z",
-      "primary_item": {
-        "id": "cfaa0c3478fc4e03e95b1f8163e51737dd0298c5",
-        "title": "Ask HN: 你希望如何在人工智能时代创业？",
-        "url": "https://news.ycombinator.com/item?id=51063812",
-        "source": "news.ycombinator.com",
         "source_name": "Buzzing"
       }
     }
